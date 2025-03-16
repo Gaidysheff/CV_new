@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-06-09 22:14+0500\n"
+"POT-Creation-Date: 2024-06-17 14:17+0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1717,7 +1717,7 @@ msgstr "Санкт-Петербургский государственный м�
 msgid "The Urals-Siberia Institute of Business"
 msgstr "Урало-Сибирский институт бизнеса"
 
-#: .\cv\templates\cv\base.html:60
+#: .\cv\templates\cv\base.html:60 .\cv\views.py:28
 msgid "Training Courses"
 msgstr "Учебные курсы"
 
@@ -2216,3 +2216,39 @@ msgstr "Исходная задача по вёрстке сайта"
 #: .\cv\templates\cv\portfolio_diploma.html:8
 msgid "The screenshot of the original website"
 msgstr "Скриншот оригинального сайта"
+
+#: .\cv\views.py:7
+msgid "Main Page"
+msgstr "Главная Страница"
+
+#: .\cv\views.py:14
+msgid "University"
+msgstr "Университет"
+
+#: .\cv\views.py:35
+msgid "IT Skills"
+msgstr "Опыт в IT"
+
+#: .\cv\views.py:42
+msgid "Long-Term Assignment"
+msgstr "Долгосрочные контракты"
+
+#: .\cv\views.py:49
+msgid "Short-Term Assignment"
+msgstr "Краткосрочные контракты"
+
+#: .\cv\views.py:56
+msgid "Portfolio"
+msgstr "Портфель работ"
+
+#: .\cv\views.py:63
+msgid "Createx Sample"
+msgstr "Домашняя страница Createx"
+
+#: .\cv\views.py:70
+msgid "Finsweet Sample"
+msgstr "Домашняя страница Finsweet"
+
+#: .\cv\views.py:76
+msgid "My Diploma project"
+msgstr "Моя дипломная работа"
