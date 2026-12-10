@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -32,7 +32,10 @@
       rel="stylesheet"
       href="{% static 'cv/css/main_styles.css' %}"
     />
-
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/lucide-static@latest/font/lucide.css"
+    />
 
     <title>{{ title }}</title>
   </head>
@@ -44,7 +47,8 @@
             <div class="header__drop">
               <div class="topnav" id="myTopnav">
                 <a href="{% url 'home' %}" class="navbar_active">
-                  {% trans 'Home' %}</a>
+                  {% trans 'Home' %}</a
+                >
                 <div class="navbar_dropdown">
                   <button class="dropbtn">
                     {% trans 'Education' %}
@@ -52,17 +56,25 @@
                   </button>
                   <div class="dropdown-content">
                     <a href="{% url 'university' %}"
-                      >{% trans 'Saint-Petersburg State Marine Technical University' %}</a
+                      >{% trans 'Saint-Petersburg State Marine Technical
+                      University' %}</a
                     >
                     <a href="{% url 'mba' %}"
                       >{% trans 'The Urals-Siberia Institute of Business' %}</a
                     >
-                    <a href="{% url 'courses' %}">{% trans 'Training Courses' as Training_Courses %}{{Training_Courses}}</a>
+                    <a href="{% url 'courses' %}"
+                      >{% trans 'Training Courses' as Training_Courses
+                      %}{{Training_Courses}}</a
+                    >
                     <a href="{% url 'it' %}">{% trans 'IT Course' %}</a>
                   </div>
                 </div>
-                <a href="{% url 'assignments' %}">{% trans 'Long-Term Assignments' %}</a>
-                <a href="{% url 'assignments_st' %}">{% trans 'Short-Term Assignments' %}</a>
+                <a href="{% url 'assignments' %}"
+                  >{% trans 'Long-Term Assignments' %}</a
+                >
+                <a href="{% url 'assignments_st' %}"
+                  >{% trans 'Short-Term Assignments' %}</a
+                >
                 <a
                   href="javascript:void(0);"
                   style="font-size: 15px"
@@ -74,27 +86,47 @@
             </div>
           </div>
 
-          <!-- Translation --> 
-          <form action="{% url 'set_language' %}" method="POST" class="translate__form">
-            {% csrf_token %} <!-- Не забываем по csrf_token для POST запросов --> 
-            <input type="hidden" name="next" value="{{ redirect_to }}">
+          <!-- Translation -->
+          <form
+            action="{% url 'set_language' %}"
+            method="POST"
+            class="translate__form"
+          >
+            {% csrf_token %}
+            <!-- Не забываем по csrf_token для POST запросов -->
+            <input type="hidden" name="next" value="{{ redirect_to }}" />
 
             <select name="language" id="language">
-              {% get_available_languages as LANGUAGES %} <!-- получаем языки --> 
-              {% get_language_info_list for LANGUAGES as languages %} <!-- Помещаем их в список languages --> 
-              {% for language in languages %} <!-- Итерируясь по списку, выводим их название на языке пользователя и код -->
+              {% get_available_languages as LANGUAGES %}
+              <!-- получаем языки -->
+              {% get_language_info_list for LANGUAGES as languages %}
+              <!-- Помещаем их в список languages -->
+              {% for language in languages %}
+              <!-- Итерируясь по списку, выводим их название на языке пользователя и код -->
 
-                <option value="{{ language.code }}"  {% if language.code == LANGUAGE_CODE %} selected {% endif %}>
-                  {{ language.name_local }} -- {{ language.code }}
-                </option>
+              <option
+                value="{{ language.code }}"
+                {%
+                if
+                language.code=""
+                ="LANGUAGE_CODE"
+                %}
+                selected
+                {%
+                endif
+                %}
+              >
+                {{ language.name_local }} -- {{ language.code }}
+              </option>
               {% endfor %}
-
             </select>
 
-            <input type="submit" class="translate__btn" value="{% trans 'set the language' %}">
-          </form> 
-
-
+            <input
+              type="submit"
+              class="translate__btn"
+              value="{% trans 'set the language' %}"
+            />
+          </form>
         </div>
       </div>
 

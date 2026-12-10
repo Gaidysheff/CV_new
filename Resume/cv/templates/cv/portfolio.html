@@ -4,50 +4,146 @@
 <!-- ----------------  -->
 {% trans 'Watch the result' as Watch_the_result %}
 <!-- ----------------  -->
+<!-- <link rel="stylesheet" href="https://unpkg.com/lucide-static@latest/font/lucide.css" />  -->
+
 <div class="container">
   <div class="portfolio">
     <div class="portfolio__area">
       <div class="portfolio__title">{% trans 'The list of completed works' %}</div>
       <!-- --- Sample No.1 --- -->
-      <div class="portfolio__sample">
-        <div class="portfolio__sample_image">
-          <a href="{% url 'portfolio_createx' %}" target="_blank">
-            <span class="tooltip-center">
-            <img
-              src="{% static 'cv/images/portfolio/Createx-thumbnail.jpg' %}"
-              alt="Portfolio icon"
-            />
-            <span class="tooltiptext-center">{% trans 'Click to watch the Initial task of the website layout' %}</span>
-          </a>
+        <div class="portfolio__link_title font-effect-emboss">
+          {% trans 'Createx Homepage' %}
         </div>
-        <div class="portfolio__link_inner">
-          <div class="portfolio__link_title font-effect-emboss">{% trans 'Createx Homepage' %}
-            
+        <div class="portfolio__sample">
+          <div class="portfolio__sample_image">
+            <a href="{% url 'portfolio_createx' %}" target="_blank">
+              <span class="tooltip-center">
+              <img
+                src="{% static 'cv/images/portfolio/Createx-thumbnail.png' %}"
+                alt="Portfolio icon"
+              />
+              <span class="tooltiptext-center">{% trans 'Click to watch the Initial task of the website layout' %}</span>
+            </a>
           </div>
-          <a href="https://createx.gaidysheff.ru" target="_blank" rel="noopener" class="portfolio__link_btn">{{Watch_the_result}}</a>
+          <div class="portfolio__link_inner">
+            <div class="portfolio__context">
+              <div class="icon-server-cog" >
+                <!-- <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgb(255, 180, 180)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-server-cog preview-icon"><path d="m10.852 14.772-.383.923"/><path d="M13.148 14.772a3 3 0 1 0-2.296-5.544l-.383-.923"/><path d="m13.148 9.228.383-.923"/><path d="m13.53 15.696-.382-.924a3 3 0 1 1-2.296-5.544"/><path d="m14.772 10.852.923-.383"/><path d="m14.772 13.148.923.383"/><path d="M4.5 10H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-.5"/><path d="M4.5 14H4a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2h-.5"/><path d="M6 18h.01"/><path d="M6 6h.01"/><path d="m9.228 10.852-.923-.383"/><path d="m9.228 13.148-.923.383"/></svg> -->
+              </div> 
+              <p>Django</p>
+              <div class="icon-wallpaper">
+                <!-- <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgb(255, 180, 180)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wallpaper preview-icon"><path d="M12 17v4"/><path d="M8 21h8"/><path d="m9 17 6.1-6.1a2 2 0 0 1 2.81.01L22 15"/><circle cx="8" cy="9" r="2"/><rect x="2" y="3" width="20" height="14" rx="2"/></svg> -->
+              </div>  
+              <p>Django</p>
+              <div class="icon-folder-cog">
+                <!-- <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgb(255, 180, 180)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wallpaper preview-icon"><path d="M12 17v4"/><path d="M8 21h8"/><path d="m9 17 6.1-6.1a2 2 0 0 1 2.81.01L22 15"/><circle cx="8" cy="9" r="2"/><rect x="2" y="3" width="20" height="14" rx="2"/></svg> -->
+              </div> 
+              <p>CSS, jQuery</p>
+              <div class="icon-globe-code" >
+                <!-- <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgb(255, 180, 180)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-globe-code preview-icon"><path d="M15.5 10 13 7.5 15.5 5"/><path d="M15.861 14A14.5 14.5 0 0 1 12 22a14.48 14.48 0 0 1 0-20 10 10 0 1 0 9.888 11.5"/><path d="M19.5 5 22 7.5 19.5 10"/><path d="M2 12h8.5"/></svg> -->
+              </div> 
+              <div >
+                <a href="https://samples.gaidysheff.ru/createx/" target="_blank" rel="noopener" class="portfolio__link">https://samples.gaidysheff.ru/createx/</a>
+              </div>
+              <div class="icon-folder-git-2" >
+                <!-- <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgb(255, 180, 180)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-folder-git-2 preview-icon"><path d="M18 19a5 5 0 0 1-5-5v8"/><path d="M9 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v5"/><circle cx="13" cy="12" r="2"/><circle cx="20" cy="19" r="2"/></svg> -->
+              </div> 
+              <div >
+                <a href="https://github.com/Gaidysheff/Samples.git" target="_blank" rel="noopener" class="portfolio__link">https://github.com/Gaidysheff/Samples.git</a>
+              </div>
+            </div>
+          </div>
         </div>
-      </div>
+
       <!-- --- Sample No.2 --- -->
-      <div class="portfolio__sample">
-        <div class="portfolio__sample_image">
-          <a href="{% url 'portfolio_finsweet' %}" target="_blank">
-            <span class="tooltip-center">
+        <div class="portfolio__link_title font-effect-emboss">
+          {% trans 'Finsweet Homepage' %}
+        </div>
+        <div class="portfolio__sample">
+          <div class="portfolio__sample_image">
+            <a href="{% url 'portfolio_createx' %}" target="_blank">
+              <span class="tooltip-center">
+              <img
+                src="{% static 'cv/images/portfolio/Finsweet-thumbnail.png' %}"
+                alt="Portfolio icon"
+              />
+              <span class="tooltiptext-center">{% trans 'Click to watch the Initial task of the website layout' %}</span>
+            </a>
+          </div>
+          <div class="portfolio__link_inner">
+            <div class="portfolio__context">
+              <div class="icon-server-cog" >
+                <!-- <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgb(255, 180, 180)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-server-cog preview-icon"><path d="m10.852 14.772-.383.923"/><path d="M13.148 14.772a3 3 0 1 0-2.296-5.544l-.383-.923"/><path d="m13.148 9.228.383-.923"/><path d="m13.53 15.696-.382-.924a3 3 0 1 1-2.296-5.544"/><path d="m14.772 10.852.923-.383"/><path d="m14.772 13.148.923.383"/><path d="M4.5 10H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-.5"/><path d="M4.5 14H4a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2h-.5"/><path d="M6 18h.01"/><path d="M6 6h.01"/><path d="m9.228 10.852-.923-.383"/><path d="m9.228 13.148-.923.383"/></svg> -->
+              </div> 
+              <p>Django</p>
+              <div class="icon-wallpaper">
+                <!-- <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgb(255, 180, 180)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wallpaper preview-icon"><path d="M12 17v4"/><path d="M8 21h8"/><path d="m9 17 6.1-6.1a2 2 0 0 1 2.81.01L22 15"/><circle cx="8" cy="9" r="2"/><rect x="2" y="3" width="20" height="14" rx="2"/></svg> -->
+              </div>  
+              <p>Django</p>
+              <div class="icon-folder-cog">
+                <!-- <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgb(255, 180, 180)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wallpaper preview-icon"><path d="M12 17v4"/><path d="M8 21h8"/><path d="m9 17 6.1-6.1a2 2 0 0 1 2.81.01L22 15"/><circle cx="8" cy="9" r="2"/><rect x="2" y="3" width="20" height="14" rx="2"/></svg> -->
+              </div> 
+              <p>CSS, jQuery</p>
+              <div class="icon-globe-code" >
+                <!-- <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgb(255, 180, 180)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-globe-code preview-icon"><path d="M15.5 10 13 7.5 15.5 5"/><path d="M15.861 14A14.5 14.5 0 0 1 12 22a14.48 14.48 0 0 1 0-20 10 10 0 1 0 9.888 11.5"/><path d="M19.5 5 22 7.5 19.5 10"/><path d="M2 12h8.5"/></svg> -->
+              </div> 
+              <div >
+                <a href="https://samples.gaidysheff.ru/finsweet/" target="_blank" rel="noopener" class="portfolio__link">https://samples.gaidysheff.ru/finsweet/</a>
+              </div>
+              <div class="icon-folder-git-2" >
+                <!-- <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgb(255, 180, 180)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-folder-git-2 preview-icon"><path d="M18 19a5 5 0 0 1-5-5v8"/><path d="M9 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v5"/><circle cx="13" cy="12" r="2"/><circle cx="20" cy="19" r="2"/></svg> -->
+              </div> 
+              <div >
+                <a href="https://github.com/Gaidysheff/Samples.git" target="_blank" rel="noopener" class="portfolio__link">https://github.com/Gaidysheff/Samples.git</a>
+              </div>
+            </div>
+          </div>
+        </div>
+            <!-- --- Sample No.3 --- -->
+        <div class="portfolio__link_title font-effect-emboss">
+          <p>{% trans 'My diploma' %}</p>
+          <p class="portfolio__link_subtitle font-effect-emboss">
+            {% trans 'CRM project based on DJANGO 4' %}
+          </p>
+        </div>
+        <div class="portfolio__sample">
+          <div class="portfolio__sample_image">
             <img
-              src="{% static 'cv/images/portfolio/Finsweet-thumbnail.jpg' %}"
+              src="{% static 'cv/images/portfolio/diploma-thumbnail.png' %}"
               alt="Portfolio icon"
             />
-            <span class="tooltiptext-center">{% trans 'Click to watch the Initial task of the website layout' %}</span>
-          </a>
-        </div>
-        <div class="portfolio__link_inner">
-          <div class="portfolio__link_title font-effect-emboss">{% trans 'Finsweet Homepage' %}
-            
           </div>
-          <a href="https://finsweet.gaidysheff.ru" target="_blank" rel="noopener" class="portfolio__link_btn">{{Watch_the_result}}</a>
+          <div class="portfolio__link_inner">
+            <div class="portfolio__context">
+              <div class="icon-server-cog" >
+                <!-- <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgb(255, 180, 180)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-server-cog preview-icon"><path d="m10.852 14.772-.383.923"/><path d="M13.148 14.772a3 3 0 1 0-2.296-5.544l-.383-.923"/><path d="m13.148 9.228.383-.923"/><path d="m13.53 15.696-.382-.924a3 3 0 1 1-2.296-5.544"/><path d="m14.772 10.852.923-.383"/><path d="m14.772 13.148.923.383"/><path d="M4.5 10H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-.5"/><path d="M4.5 14H4a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2h-.5"/><path d="M6 18h.01"/><path d="M6 6h.01"/><path d="m9.228 10.852-.923-.383"/><path d="m9.228 13.148-.923.383"/></svg> -->
+              </div> 
+              <p>Django</p>
+              <div class="icon-wallpaper">
+                <!-- <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgb(255, 180, 180)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wallpaper preview-icon"><path d="M12 17v4"/><path d="M8 21h8"/><path d="m9 17 6.1-6.1a2 2 0 0 1 2.81.01L22 15"/><circle cx="8" cy="9" r="2"/><rect x="2" y="3" width="20" height="14" rx="2"/></svg> -->
+              </div>  
+              <p>Django</p>
+              <div class="icon-folder-cog">
+                <!-- <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgb(255, 180, 180)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wallpaper preview-icon"><path d="M12 17v4"/><path d="M8 21h8"/><path d="m9 17 6.1-6.1a2 2 0 0 1 2.81.01L22 15"/><circle cx="8" cy="9" r="2"/><rect x="2" y="3" width="20" height="14" rx="2"/></svg> -->
+              </div> 
+              <p>CSS (via SCSS)</p>
+              <div class="icon-globe-code" >
+                <!-- <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgb(255, 180, 180)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-globe-code preview-icon"><path d="M15.5 10 13 7.5 15.5 5"/><path d="M15.861 14A14.5 14.5 0 0 1 12 22a14.48 14.48 0 0 1 0-20 10 10 0 1 0 9.888 11.5"/><path d="M19.5 5 22 7.5 19.5 10"/><path d="M2 12h8.5"/></svg> -->
+              </div> 
+              <div>
+                <a href="https://samples.gaidysheff.ru/diploma/" target="_blank" rel="noopener" class="portfolio__link">https://samples.gaidysheff.ru/diploma/</a>
+              </div>
+              <div class="icon-folder-git-2" >
+                <!-- <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgb(255, 180, 180)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-folder-git-2 preview-icon"><path d="M18 19a5 5 0 0 1-5-5v8"/><path d="M9 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v5"/><circle cx="13" cy="12" r="2"/><circle cx="20" cy="19" r="2"/></svg> -->
+              </div> 
+              <div>
+                <a href="https://github.com/Gaidysheff/Samples.git" target="_blank" rel="noopener" class="portfolio__link">https://github.com/Gaidysheff/Samples.git</a>
+              </div>
+            </div>
+          </div>
         </div>
-      </div>
-            <!-- --- Sample No.3 --- -->
-      <div class="portfolio__sample">
+        <!-- ----------------------------- -->
+      <!-- <div class="portfolio__sample">
         <div class="portfolio__sample_image">
           <a href="{% url 'portfolio_diploma' %}" target="_blank">
             <span class="tooltip-center">
@@ -65,9 +161,49 @@
           </div>
           <a href="https://diploma.gaidysheff.ru/" target="_blank" rel="noopener" class="portfolio__link_btn">{{Watch_the_result}}</a>
         </div>
-      </div>
+      </div> -->
       <!-- --- Sample No.4 --- -->
-      <div class="portfolio__sample">
+        <div class="portfolio__link_title font-effect-emboss">{% trans 'Village website' %}
+          <p class="portfolio__link_subtitle font-effect-emboss">{% trans 'project based on DJANGO 4' %}</p>
+        </div>
+        <div class="portfolio__sample">
+          <div class="portfolio__sample_image">
+            <img
+              src="{% static 'cv/images/portfolio/novokosulino2.png' %}"
+              alt="Portfolio icon"
+            />
+          </div>
+          <div class="portfolio__link_inner">
+            <div class="portfolio__context">
+              <div class="icon-server-cog" >
+                <!-- <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgb(255, 180, 180)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-server-cog preview-icon"><path d="m10.852 14.772-.383.923"/><path d="M13.148 14.772a3 3 0 1 0-2.296-5.544l-.383-.923"/><path d="m13.148 9.228.383-.923"/><path d="m13.53 15.696-.382-.924a3 3 0 1 1-2.296-5.544"/><path d="m14.772 10.852.923-.383"/><path d="m14.772 13.148.923.383"/><path d="M4.5 10H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-.5"/><path d="M4.5 14H4a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2h-.5"/><path d="M6 18h.01"/><path d="M6 6h.01"/><path d="m9.228 10.852-.923-.383"/><path d="m9.228 13.148-.923.383"/></svg> -->
+              </div> 
+              <p>Django</p>
+              <div class="icon-wallpaper">
+                <!-- <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgb(255, 180, 180)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wallpaper preview-icon"><path d="M12 17v4"/><path d="M8 21h8"/><path d="m9 17 6.1-6.1a2 2 0 0 1 2.81.01L22 15"/><circle cx="8" cy="9" r="2"/><rect x="2" y="3" width="20" height="14" rx="2"/></svg> -->
+              </div>  
+              <p>Django</p>
+              <div class="icon-folder-cog">
+                <!-- <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgb(255, 180, 180)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wallpaper preview-icon"><path d="M12 17v4"/><path d="M8 21h8"/><path d="m9 17 6.1-6.1a2 2 0 0 1 2.81.01L22 15"/><circle cx="8" cy="9" r="2"/><rect x="2" y="3" width="20" height="14" rx="2"/></svg> -->
+              </div> 
+              <p>CSS, Bootstrap CSS and JS</p>
+              <div class="icon-globe-code" >
+                <!-- <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgb(255, 180, 180)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-globe-code preview-icon"><path d="M15.5 10 13 7.5 15.5 5"/><path d="M15.861 14A14.5 14.5 0 0 1 12 22a14.48 14.48 0 0 1 0-20 10 10 0 1 0 9.888 11.5"/><path d="M19.5 5 22 7.5 19.5 10"/><path d="M2 12h8.5"/></svg> -->
+              </div> 
+              <div>
+                <a href="https://новокосулино-2.рф" target="_blank" rel="noopener" class="portfolio__link">https://новокосулино-2.рф</a>
+              </div>
+              <div class="icon-folder-git-2" >
+                <!-- <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgb(255, 180, 180)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-folder-git-2 preview-icon"><path d="M18 19a5 5 0 0 1-5-5v8"/><path d="M9 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v5"/><circle cx="13" cy="12" r="2"/><circle cx="20" cy="19" r="2"/></svg> -->
+              </div> 
+              <div>
+                <a href="https://github.com/Gaidysheff/92-NOVOKOSULINO-2.git" target="_blank" rel="noopener" class="portfolio__link">https://github.com/Gaidysheff/92-NOVOKOSULINO-2.git</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- ---------------------------- -->
+      <!-- <div class="portfolio__sample">
         <div class="portfolio__sample_image">
           <a href="{% url 'portfolio_diploma' %}" target="_blank">
             <span class="tooltip-center">
@@ -83,10 +219,50 @@
             
             <p class="portfolio__link_subtitle font-effect-emboss">{% trans 'project based on DJANGO 4' %}</p>
           </div>
-          <a href="https://novokosulino.gaidysheff.ru/charts/" target="_blank" rel="noopener" class="portfolio__link_btn">{{Watch_the_result}}</a>
+          <a href="https://новокосулино-2.рф/vote2024/" target="_blank" rel="noopener" class="portfolio__link_btn">{{Watch_the_result}}</a>
         </div>
-      </div>
+      </div> -->
       <!-- --------- -->
+        <!-- --- Sample No.5 --- -->
+        <div class="portfolio__link_title font-effect-emboss">
+          {% trans 'Eshop Homepage' %}
+        </div>
+        <div class="portfolio__sample">
+          <div class="portfolio__sample_image">
+            <img
+              src="{% static 'cv/images/portfolio/eshop.png' %}"
+              alt="Portfolio icon"
+            />
+          </div>
+          <div class="portfolio__link_inner">
+            <div class="portfolio__context">
+              <div class="icon-server-cog" >
+                <!-- <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgb(255, 180, 180)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-server-cog preview-icon"><path d="m10.852 14.772-.383.923"/><path d="M13.148 14.772a3 3 0 1 0-2.296-5.544l-.383-.923"/><path d="m13.148 9.228.383-.923"/><path d="m13.53 15.696-.382-.924a3 3 0 1 1-2.296-5.544"/><path d="m14.772 10.852.923-.383"/><path d="m14.772 13.148.923.383"/><path d="M4.5 10H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-.5"/><path d="M4.5 14H4a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2h-.5"/><path d="M6 18h.01"/><path d="M6 6h.01"/><path d="m9.228 10.852-.923-.383"/><path d="m9.228 13.148-.923.383"/></svg> -->
+              </div> 
+              <p>Django</p>
+              <div class="icon-wallpaper">
+                <!-- <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgb(255, 180, 180)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wallpaper preview-icon"><path d="M12 17v4"/><path d="M8 21h8"/><path d="m9 17 6.1-6.1a2 2 0 0 1 2.81.01L22 15"/><circle cx="8" cy="9" r="2"/><rect x="2" y="3" width="20" height="14" rx="2"/></svg> -->
+              </div>  
+              <p>React, TypeScript</p>
+              <div class="icon-folder-cog">
+                <!-- <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgb(255, 180, 180)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wallpaper preview-icon"><path d="M12 17v4"/><path d="M8 21h8"/><path d="m9 17 6.1-6.1a2 2 0 0 1 2.81.01L22 15"/><circle cx="8" cy="9" r="2"/><rect x="2" y="3" width="20" height="14" rx="2"/></svg> -->
+              </div> 
+              <p>Tailwind CSS, Tanstack Router, Tanstack Query</p>
+              <div class="icon-globe-code" >
+                <!-- <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgb(255, 180, 180)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-globe-code preview-icon"><path d="M15.5 10 13 7.5 15.5 5"/><path d="M15.861 14A14.5 14.5 0 0 1 12 22a14.48 14.48 0 0 1 0-20 10 10 0 1 0 9.888 11.5"/><path d="M19.5 5 22 7.5 19.5 10"/><path d="M2 12h8.5"/></svg> -->
+              </div> 
+              <div >
+                <a href="https://eshop.gaidysheff.ru" target="_blank" rel="noopener" class="portfolio__link">https://eshop.gaidysheff.ru</a>
+              </div>
+              <div class="icon-folder-git-2" >
+                <!-- <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgb(255, 180, 180)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-folder-git-2 preview-icon"><path d="M18 19a5 5 0 0 1-5-5v8"/><path d="M9 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v5"/><circle cx="13" cy="12" r="2"/><circle cx="20" cy="19" r="2"/></svg> -->
+              </div> 
+              <div >
+                <a href="https://github.com/Gaidysheff/E-WEBSITE-TS.git" target="_blank" rel="noopener" class="portfolio__link">https://github.com/Gaidysheff/E-WEBSITE-TS.git</a>
+              </div>
+            </div>
+          </div>
+        </div>
     </div>
   </div>
 </div>

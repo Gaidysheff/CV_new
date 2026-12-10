@@ -8,16 +8,17 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-06-17 14:17+0500\n"
+"POT-Creation-Date: 2026-12-10 14:24+0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%"
-"10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || (n%"
-"100>=11 && n%100<=14)? 2 : 3);\n"
+"Plural-Forms: nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
+"%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || (n"
+"%100>=11 && n%100<=14)? 2 : 3);\n"
 
 #: .\cv\templates\cv\assignments.html:5
 msgid "Open to see details ..."
@@ -677,10 +678,11 @@ msgid ""
 "No. 2 approved by the Government Statement No. 13, 23.01.2007)"
 msgstr ""
 "Проведение 8 тренингов по теме «Повышение конкурентоспособности предприятий "
-"малого бизнеса» в рамках областной государственной программы «Государственная "
-"поддержка малому предпринимательству и инфраструктуры в Свердловской области "
-"в 2006-2008 гг.», финансируемой Правительством Свердловской области (лот № "
-"2, утверждено правительственным постановлением № 13 от 23.01.2007)"
+"малого бизнеса» в рамках областной государственной программы "
+"«Государственная поддержка малому предпринимательству и инфраструктуры в "
+"Свердловской области в 2006-2008 гг.», финансируемой Правительством "
+"Свердловской области (лот № 2, утверждено правительственным постановлением № "
+"13 от 23.01.2007)"
 
 #: .\cv\templates\cv\assignments.html:790
 msgid ""
@@ -1110,8 +1112,8 @@ msgid ""
 "The Tacis Local Support Office, SCR-E/110990/C/SV/RU \"Support to Local "
 "Capacity Building through Local Support Offices in the RF\""
 msgstr ""
-"Программа сотрудничества «ЕС-Россия», проект SCR-E/110990/C/SV/RU «Поддержка в "
-"развитии местных возможностей посредством Региональных Бюро Поддержки "
+"Программа сотрудничества «ЕС-Россия», проект SCR-E/110990/C/SV/RU «Поддержка "
+"в развитии местных возможностей посредством Региональных Бюро Поддержки "
 "(Технические Офисы) в Российской Федерации»"
 
 #: .\cv\templates\cv\assignments.html:1573 .\cv\templates\cv\index.html:442
@@ -1701,39 +1703,31 @@ msgid "Business seminars I carried out for SMEs"
 msgstr ""
 "Бизнес-семинары, которые я проводил для предприятий малого и среднего бизнеса"
 
-#: .\cv\templates\cv\base.html:47
+#: .\cv\templates\cv\base.html:50
 msgid "Home"
 msgstr "Домой"
 
-#: .\cv\templates\cv\base.html:50 .\cv\templates\cv\index.html:95
+#: .\cv\templates\cv\base.html:54 .\cv\templates\cv\index.html:95
 msgid "Education"
 msgstr "Образование"
 
-#: .\cv\templates\cv\base.html:55 .\cv\templates\cv\education-1.html:15
-msgid "Saint-Petersburg State Marine Technical University"
-msgstr "Санкт-Петербургский государственный морской технический университет"
-
-#: .\cv\templates\cv\base.html:58 .\cv\templates\cv\education-2.html:40
+#: .\cv\templates\cv\base.html:63 .\cv\templates\cv\education-2.html:40
 msgid "The Urals-Siberia Institute of Business"
 msgstr "Урало-Сибирский институт бизнеса"
 
-#: .\cv\templates\cv\base.html:60 .\cv\views.py:28
-msgid "Training Courses"
-msgstr "Учебные курсы"
-
-#: .\cv\templates\cv\base.html:61
+#: .\cv\templates\cv\base.html:69
 msgid "IT Course"
 msgstr "ИТ-курс"
 
-#: .\cv\templates\cv\base.html:64
+#: .\cv\templates\cv\base.html:73
 msgid "Long-Term Assignments"
 msgstr "Долгосрочные контракты"
 
-#: .\cv\templates\cv\base.html:65
+#: .\cv\templates\cv\base.html:76
 msgid "Short-Term Assignments"
 msgstr "Краткосрочные контракты"
 
-#: .\cv\templates\cv\base.html:94
+#: .\cv\templates\cv\base.html:127
 msgid "set the language"
 msgstr "установить язык"
 
@@ -1752,17 +1746,21 @@ msgstr ""
 "политехнического института. После основания в новом институте обучалось "
 "около 200 студентов."
 
+#: .\cv\templates\cv\education-1.html:15
+msgid "Saint-Petersburg State Marine Technical University"
+msgstr "Санкт-Петербургский государственный морской технический университет"
+
 #: .\cv\templates\cv\education-1.html:18
 msgid ""
 "St. Petersburg State Maritime Technical University (until 1990 - Leningrad "
-"Order of Lenin Shipbuilding Institute (unofficially - Korabelka), in 1990-"
-"1992 - Leningrad State Maritime Technical University) is a technical higher "
-"education institution in St. Petersburg. The only educational institution in "
-"Russia in which three main faculties train world-class marine engineers in "
-"the design, construction and technical operation of sea vessels, surface "
-"combat ships and submarines, weapons, ship power plants, instruments, "
-"technical equipment for exploration and production oil, gas and other "
-"minerals on the seabed."
+"Order of Lenin Shipbuilding Institute (unofficially - Korabelka), in "
+"1990-1992 - Leningrad State Maritime Technical University) is a technical "
+"higher education institution in St. Petersburg. The only educational "
+"institution in Russia in which three main faculties train world-class marine "
+"engineers in the design, construction and technical operation of sea "
+"vessels, surface combat ships and submarines, weapons, ship power plants, "
+"instruments, technical equipment for exploration and production oil, gas and "
+"other minerals on the seabed."
 msgstr ""
 "Санкт-Петербу́ргский госуда́рственный морско́й техни́ческий университе́т (до 1990 "
 "года — Ленинградский ордена Ленина кораблестроительный институт "
@@ -2171,41 +2169,45 @@ msgstr "Портфолио выполненных работ"
 msgid "Watch the result"
 msgstr "Посмотреть результат"
 
-#: .\cv\templates\cv\portfolio.html:10
+#: .\cv\templates\cv\portfolio.html:12
 msgid "The list of completed works"
 msgstr "Список законченных работ"
 
-#: .\cv\templates\cv\portfolio.html:20 .\cv\templates\cv\portfolio.html:39
-msgid "Click to watch the Initial task of the website layout"
-msgstr "Нажмите, чтобы посмотреть Исходное задание по вёрстке сайта"
-
-#: .\cv\templates\cv\portfolio.html:24
+#: .\cv\templates\cv\portfolio.html:15
 msgid "Createx Homepage"
 msgstr "Домашняя страница Createx"
 
-#: .\cv\templates\cv\portfolio.html:43
+#: .\cv\templates\cv\portfolio.html:25 .\cv\templates\cv\portfolio.html:70
+msgid "Click to watch the Initial task of the website layout"
+msgstr "Нажмите, чтобы посмотреть Исходное задание по вёрстке сайта"
+
+#: .\cv\templates\cv\portfolio.html:60
 msgid "Finsweet Homepage"
 msgstr "Домашняя страница Finsweet"
 
-#: .\cv\templates\cv\portfolio.html:58 .\cv\templates\cv\portfolio.html:78
-msgid "Click to watch the screenshot of the page"
-msgstr "Нажмите, чтобы посмотреть скриншот страницы"
-
-#: .\cv\templates\cv\portfolio.html:62
+#: .\cv\templates\cv\portfolio.html:104 .\cv\templates\cv\portfolio.html:158
 msgid "My diploma"
 msgstr "Моя дипломная работа"
 
-#: .\cv\templates\cv\portfolio.html:64
+#: .\cv\templates\cv\portfolio.html:106 .\cv\templates\cv\portfolio.html:160
 msgid "CRM project based on DJANGO 4"
 msgstr "CRM-проект на базе DJANGO 4"
 
-#: .\cv\templates\cv\portfolio.html:82
+#: .\cv\templates\cv\portfolio.html:154 .\cv\templates\cv\portfolio.html:214
+msgid "Click to watch the screenshot of the page"
+msgstr "Нажмите, чтобы посмотреть скриншот страницы"
+
+#: .\cv\templates\cv\portfolio.html:166 .\cv\templates\cv\portfolio.html:218
 msgid "Village website"
 msgstr "Вебсайт ТСН «Новокосулино-2»"
 
-#: .\cv\templates\cv\portfolio.html:84
+#: .\cv\templates\cv\portfolio.html:167 .\cv\templates\cv\portfolio.html:220
 msgid "project based on DJANGO 4"
 msgstr "проект на базе DJANGO 4"
+
+#: .\cv\templates\cv\portfolio.html:228
+msgid "Eshop Homepage"
+msgstr "Вебсайт «Типовой онлайн магазин»"
 
 #: .\cv\templates\cv\portfolio_createx.html:9
 #: .\cv\templates\cv\portfolio_finsweet.html:8
@@ -2224,6 +2226,10 @@ msgstr "Главная Страница"
 #: .\cv\views.py:14
 msgid "University"
 msgstr "Университет"
+
+#: .\cv\views.py:28
+msgid "Training Courses"
+msgstr "Учебные курсы"
 
 #: .\cv\views.py:35
 msgid "IT Skills"

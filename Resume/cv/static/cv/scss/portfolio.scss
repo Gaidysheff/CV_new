@@ -63,6 +63,7 @@
     text-align: center;
     font-size: 2.5rem;
     color: #de7f7f;
+    margin: 0 0 2px 0;
   }
 
   &__link_subtitle {
@@ -71,6 +72,7 @@
     font-size: 1.5rem;
     line-height: 1;
     color: #de7f7f;
+    margin: 0 0 5px 0;
   }
 
   &__link_btn {
@@ -82,22 +84,53 @@
     font-size: 2rem;
     color: #ebe6d6;
     // -webkit-text-stroke: 1px #860000; /* Толщина и цвет обводки */
-    box-shadow: 5px 5px 10px #5d0808, inset -5px -5px 8px -4px #4f0707,
-      -5px -5px 10px #e45757, inset 5px 5px 8px -4px #e04b4b;
-    text-shadow: 0px 4px 3px rgba(211, 9, 9, 0.623),
-      0px 8px 13px rgba(199, 6, 6, 0.59), 0px 18px 23px rgba(211, 10, 10, 0.671);
+    box-shadow:
+      5px 5px 10px #5d0808,
+      inset -5px -5px 8px -4px #4f0707,
+      -5px -5px 10px #e45757,
+      inset 5px 5px 8px -4px #e04b4b;
+    text-shadow:
+      0px 4px 3px rgba(211, 9, 9, 0.623),
+      0px 8px 13px rgba(199, 6, 6, 0.59),
+      0px 18px 23px rgba(211, 10, 10, 0.671);
     cursor: pointer;
 
     &:active {
-      box-shadow: 5px 5px 10px #490606, inset -5px -5px 8px -4px #560707,
-        inset -6px -6px 8px 0 #dc6868, -5px -5px 10px #e03e3e,
-        inset 5px 5px 8px -4px #d53131, inset 6px 6px 8px 0 #5f0a0a;
+      box-shadow:
+        5px 5px 10px #490606,
+        inset -5px -5px 8px -4px #560707,
+        inset -6px -6px 8px 0 #dc6868,
+        -5px -5px 10px #e03e3e,
+        inset 5px 5px 8px -4px #d53131,
+        inset 6px 6px 8px 0 #5f0a0a;
     }
 
     &:active {
       font-size: 95%;
       transition: all 0.5s;
     }
+  }
+  &__link {
+    cursor: pointer;
+    overflow-wrap: anywhere;
+
+    &:hover {
+      font-size: 110%;
+      transition: all 0.5s;
+      color: rgb(255, 255, 255);
+      text-shadow: 6px 6px #5c0000;
+    }
+  }
+
+  &__context {
+    display: grid;
+    grid-template-columns: 10% 90%; /* 2 колонки */
+    // grid-template-rows: repeat(5, 100px); /* 5 строк */
+    gap: 10px;
+    margin: 20px;
+    padding: 0 5px 0 0;
+    color: rgb(255, 180, 180);
+    font-size: 24px;
   }
 }
 
@@ -173,6 +206,9 @@
     &__link_btn {
       font-size: 1.8rem;
     }
+    &__context {
+      font-size: 1.3rem;
+    }
   }
 }
 
@@ -207,44 +243,34 @@
     &__title {
       margin-bottom: 20px;
     }
-  }
-}
-
-@media screen and (max-width: 700px) {
-  .portfolio {
-    &__course {
-      font-size: 0.9rem;
-      line-height: 1.2;
-    }
-
-    &__title {
-      font-size: 1.3rem;
-    }
-
-    &__link_title {
+    &__context {
       font-size: 1.1rem;
     }
-
-    &__link_subtitle {
-      font-size: 0.8rem;
-    }
-
-    &__link_btn {
-      font-size: 0.9rem;
-      padding: 5px 0px;
-    }
-
-    &__sample {
-      margin-bottom: 20px;
-    }
-
-    &__title {
-      margin-bottom: 10px;
-    }
   }
 }
 
-@media screen and (max-width: 500px) {
+@media screen and (max-width: 870px) {
+  .portfolio {
+    &__context {
+      font-size: 20px;
+    }
+    &__context {
+      font-size: 1rem;
+    }
+  }
+}
+@media screen and (max-width: 785px) {
+  .portfolio {
+    &__context {
+      font-size: 16px;
+    }
+
+    &__context {
+      font-size: 0.9rem;
+    }
+  }
+}
+@media screen and (max-width: 700px) {
   .portfolio {
     &__course {
       padding: 10px 10px;
@@ -261,36 +287,93 @@
     }
 
     &__sample {
-      flex-direction: column-reverse;
+      flex-direction: column;
+      align-items: center;
     }
 
     &__sample_image,
     &__link_inner {
       justify-content: center;
-      width: 100%;
+      width: 90%;
       max-width: 100%;
     }
 
     &__sample_image {
       margin: 0px;
       border-radius: 0px;
-      border-bottom-left-radius: 10px;
-      border-bottom-right-radius: 10px;
+      border-top-left-radius: 10px;
+      border-top-right-radius: 10px;
+      img {
+        border-radius: 0;
+      }
     }
 
     &__link_inner {
       border: none;
       border-radius: 0px;
-      padding: 20px 0px;
-      border-top-left-radius: 10px;
-      border-top-right-radius: 10px;
+      border-bottom-left-radius: 10px;
+      border-bottom-right-radius: 10px;
     }
 
     &__link_title {
-      padding-bottom: 20px;
+      margin-bottom: 5px;
+      line-height: 1.1;
+    }
+
+    &__context {
+      font-size: 1.1rem;
     }
   }
 }
+
+@media screen and (max-width: 670px) {
+  .portfolio {
+    &__context {
+      margin: 10px;
+    }
+  }
+}
+@media screen and (max-width: 580px) {
+  .portfolio {
+    &__context {
+      font-size: 0.9rem;
+    }
+  }
+}
+
+// @media screen and (max-width: 700px) {
+//   .portfolio {
+//     &__course {
+//       font-size: 0.9rem;
+//       line-height: 1.2;
+//     }
+
+//     &__title {
+//       font-size: 1.3rem;
+//     }
+
+//     &__link_title {
+//       font-size: 1.1rem;
+//     }
+
+//     &__link_subtitle {
+//       font-size: 0.8rem;
+//     }
+
+//     &__link_btn {
+//       font-size: 0.9rem;
+//       padding: 5px 0px;
+//     }
+
+//     &__sample {
+//       margin-bottom: 20px;
+//     }
+
+//     &__title {
+//       margin-bottom: 10px;
+//     }
+//   }
+// }
 
 @media screen and (max-width: 350px) {
   .portfolio {
@@ -299,6 +382,10 @@
     }
 
     &__title {
+      font-size: 0.7rem;
+    }
+
+    &__context {
       font-size: 0.7rem;
     }
   }
