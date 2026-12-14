@@ -3032,6 +3032,8 @@ a.button_ST-Assignments:active {
   }
   .portfolio__sample_image img {
     border-radius: 0;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
   }
   .portfolio__link_inner {
     border: none;

@@ -22,10 +22,7 @@
 
     <article class="cover__left_side">
       <div class="cover__image">
-        <img
-          src="{% static 'cv/images/images/EUGENE-3.jpg' %}"
-          alt="EUGENE-3"
-        />
+        <img src="{% static 'cv/images/images/EUGENE-3.jpg' %}" alt="EUGENE-3" />
       </div>
 
       <div id="myName-smaller">
@@ -38,38 +35,20 @@
         <div class="cover__red_heading">{% trans 'General' %}</div>
       </div>
       <div class="cover__item-title">{% trans 'Date of Birth:' %}</div>
-      <div class="cover__item-value">
-        {% trans 'the 1 <sup>st</sup> of December, 1970' %}
-      </div>
+      <div class="cover__item-value">{% trans 'the 1 <sup>st</sup> of December, 1970' %}</div>
       <div class="cover__item-title">{% trans 'Place of Birth:' %}</div>
       <div class="cover__line_flag">
-        <img
-          src="{% static 'cv/images/images/icons8-ссср-48.png' %}"
-          alt="USSR"
-          class="cover__small_flag"
-        />
+        <img src="{% static 'cv/images/images/icons8-ссср-48.png' %}" alt="USSR" class="cover__small_flag" />
         <div class="cover__item-value">{% trans 'Kuibyshev, the USSR' %}</div>
       </div>
-      <div class="cover__item-title">
-        {% trans 'Nationality(ies) at birth:' %}
-      </div>
+      <div class="cover__item-title">{% trans 'Nationality(ies) at birth:' %}</div>
       <div class="cover__line_flag">
-        <img
-          src="{% static 'cv/images/images/icons8-ссср-48.png' %}"
-          alt="USSR"
-          class="cover__small_flag"
-        />
+        <img src="{% static 'cv/images/images/icons8-ссср-48.png' %}" alt="USSR" class="cover__small_flag" />
         <div class="cover__item-value">{% trans 'the USSR' %}</div>
       </div>
-      <div class="cover__item-title">
-        {% trans 'Present nationality(ies):' %}
-      </div>
+      <div class="cover__item-title">{% trans 'Present nationality(ies):' %}</div>
       <div class="cover__line_flag">
-        <img
-          src="{% static 'cv/images/images/icons8-россия-48.png' %}"
-          alt="Russia"
-          class="cover__small_flag"
-        />
+        <img src="{% static 'cv/images/images/icons8-россия-48.png' %}" alt="Russia" class="cover__small_flag" />
         <div class="cover__item-value">{{ the_Russian_Federation }}</div>
       </div>
       <div class="cover__item-title">{% trans 'Sex:' %}</div>
@@ -95,18 +74,10 @@
         <div class="cover__red_heading">{% trans 'Education' %}</div>
       </div>
       <div class="cover__links-education">
-        <a class="cover__education" href="{% url 'university' %}"
-          >{% trans 'Diploma “Suma Cum Laude”, <br />Master of Economy and Management of Enterprises' %}</a
-        >
-        <a class="cover__education" href="{% url 'mba' %}"
-          >{% trans 'Diploma of Master of Business Administration' %}</a
-        >
-        <a class="cover__education" href="{% url 'courses' %}"
-          >{{ Training_Courses }}</a
-        >
-        <a class="cover__education" href="{% url 'it' %}"
-          >{% trans 'Full Stack Web Development Course' %}</a
-        >
+        <a class="cover__education" href="{% url 'university' %}">{% trans 'Diploma “Suma Cum Laude”, <br />Master of Economy and Management of Enterprises' %}</a>
+        <a class="cover__education" href="{% url 'mba' %}">{% trans 'Diploma of Master of Business Administration' %}</a>
+        <a class="cover__education" href="{% url 'courses' %}">{{ Training_Courses }}</a>
+        <a class="cover__education" href="{% url 'it' %}">{% trans 'Full Stack Web Development Course' %}</a>
       </div>
 
       <div class="cover__subsection">
@@ -178,34 +149,20 @@
 
       <div class="cover__subsection">
         <div class="cover__red-box"></div>
-        <div class="cover__red_heading">
-          {% trans 'Skills in Web Development' %}
-        </div>
+        <div class="cover__red_heading">{% trans 'Skills in Web Development' %}</div>
       </div>
       <div class="cover__skill-logos">
         <div class="cover__image">
-          <img
-            src="{% static 'cv/images/logos/python.png' %}"
-            alt="python logo"
-          />
+          <img src="{% static 'cv/images/logos/python.png' %}" alt="python logo" />
         </div>
         <div class="cover__image">
-          <img
-            src="{% static 'cv/images/logos/django.png' %}"
-            alt="django logo"
-          />
+          <img src="{% static 'cv/images/logos/django.png' %}" alt="django logo" />
         </div>
         <div class="cover__image">
-          <img
-            src="{% static 'cv/images/logos/react.png' %}"
-            alt="react logo"
-          />
+          <img src="{% static 'cv/images/logos/react.png' %}" alt="react logo" />
         </div>
         <div class="cover__image">
-          <img
-            src="{% static 'cv/images/logos/html-w.png' %}"
-            alt="html logo"
-          />
+          <img src="{% static 'cv/images/logos/html-w.png' %}" alt="html logo" />
         </div>
         <div class="cover__image">
           <img src="{% static 'cv/images/logos/css-w.png' %}" alt="css logo" />
@@ -216,94 +173,49 @@
       </div>
       <div class="cover__skill-logos-secondary">
         <div class="cover__image">
-          <img
-            src="{% static 'cv/images/logos/secondary/rest.png' %}"
-            alt="js logo"
-          />
+          <img src="{% static 'cv/images/logos/secondary/rest.png' %}" alt="js logo" />
         </div>
         <div class="cover__image">
-          <img
-            src="{% static 'cv/images/logos/secondary/redux.png' %}"
-            alt="js logo"
-          />
+          <img src="{% static 'cv/images/logos/secondary/redux.png' %}" alt="js logo" />
         </div>
         <div class="cover__image">
-          <img
-            src="{% static 'cv/images/logos/secondary/TypeScript.png' %}"
-            alt="js logo"
-          />
+          <img src="{% static 'cv/images/logos/secondary/TypeScript.png' %}" alt="js logo" />
         </div>
         <div class="cover__image">
-          <img
-            src="{% static 'cv/images/logos/secondary/postgre.png' %}"
-            alt="css logo"
-          />
+          <img src="{% static 'cv/images/logos/secondary/postgre.png' %}" alt="css logo" />
         </div>
         <div class="cover__image">
-          <img
-            src="{% static 'cv/images/logos/secondary/sqlite.png' %}"
-            alt="js logo"
-          />
+          <img src="{% static 'cv/images/logos/secondary/sqlite.png' %}" alt="js logo" />
         </div>
         <div class="cover__image">
-          <img
-            src="{% static 'cv/images/logos/secondary/celery.png' %}"
-            alt="python logo"
-          />
+          <img src="{% static 'cv/images/logos/secondary/celery.png' %}" alt="python logo" />
         </div>
         <div class="cover__image">
-          <img
-            src="{% static 'cv/images/logos/secondary/redis.png' %}"
-            alt="js logo"
-          />
+          <img src="{% static 'cv/images/logos/secondary/redis.png' %}" alt="js logo" />
         </div>
         <div class="cover__image">
-          <img
-            src="{% static 'cv/images/logos/secondary/docker.png' %}"
-            alt="django logo"
-          />
+          <img src="{% static 'cv/images/logos/secondary/docker.png' %}" alt="django logo" />
         </div>
         <div class="cover__image">
-          <img
-            src="{% static 'cv/images/logos/secondary/github.png' %}"
-            alt="react logo"
-          />
+          <img src="{% static 'cv/images/logos/secondary/github.png' %}" alt="react logo" />
         </div>
         <div class="cover__image">
-          <img
-            src="{% static 'cv/images/logos/secondary/sass.png' %}"
-            alt="sass logo"
-          />
+          <img src="{% static 'cv/images/logos/secondary/sass.png' %}" alt="sass logo" />
         </div>
         <div class="cover__image">
-          <img
-            src="{% static 'cv/images/logos/secondary/nodeJS.png' %}"
-            alt="nodeJS logo"
-          />
+          <img src="{% static 'cv/images/logos/secondary/nodeJS.png' %}" alt="nodeJS logo" />
         </div>
         <div class="cover__image">
-          <img
-            src="{% static 'cv/images/logos/secondary/webpack.png' %}"
-            alt="js logo"
-          />
+          <img src="{% static 'cv/images/logos/secondary/webpack.png' %}" alt="js logo" />
         </div>
         <div class="cover__image">
-          <img
-            src="{% static 'cv/images/logos/secondary/vite-js-256-logo.png' %}"
-            alt="js logo"
-          />
+          <img src="{% static 'cv/images/logos/secondary/vite-js-256-logo.png' %}" alt="js logo" />
         </div>
         <div class="cover__image">
-          <img
-            src="{% static 'cv/images/logos/secondary/bootstrap.png' %}"
-            alt="bootstrap logo"
-          />
+          <img src="{% static 'cv/images/logos/secondary/bootstrap.png' %}" alt="bootstrap logo" />
         </div>
         <div class="cover__image">
-          <img
-            src="{% static 'cv/images/logos/secondary/mui.png' %}"
-            alt="html logo"
-          />
+          <img src="{% static 'cv/images/logos/secondary/mui.png' %}" alt="html logo" />
         </div>
       </div>
     </article>
@@ -321,30 +233,14 @@
         <div class="cover__red_heading">{% trans 'Profile' %}</div>
       </div>
       <div>
-        <div class="cover__profile red_start">
-          {% trans 'Direct experience in Project Cycle Management, Project Proposal Assessment, Project Monitoring and Evaluation.' %}
-        </div>
-        <div class="cover__profile red_start">
-          {% trans 'Institutional capacity building of Local Governments in the field of project identification, formulation and implementation.' %}
-        </div>
-        <div class="cover__profile red_start">
-          {% trans 'Experience in Business Support and Market Scanning for foreign companies willing to enter the emergency market.' %}
-        </div>
-        <div class="cover__profile">
-          {% trans '29 years experience as an Expert/Consultant/Manager in various international projects, and commercial enterprises.' %}
-        </div>
-        <div class="cover__profile red_start">
-          {% trans 'Human resource development of local beneficiaries of the EU funded projects for ensuring sustainability and continuation of after-project activities.' %}
-        </div>
-        <div class="cover__profile red_start">
-          {% trans 'Advanced development of training manuals and execution of training seminars and workshops.' %}
-        </div>
-        <div class="cover__profile red_start">
-          {% trans 'Relevant experience in various Management fields: Development Strategies; Budgeting; Team building; Action Plans; Planning and Monitoring.' %}
-        </div>
-        <div class="cover__profile red_start">
-          {% trans 'Distant learning and obtaining a new profession and knowledge as Fullstack Developer based on Phyton.' %}
-        </div>
+        <div class="cover__profile red_start">{% trans 'Direct experience in Project Cycle Management, Project Proposal Assessment, Project Monitoring and Evaluation.' %}</div>
+        <div class="cover__profile red_start">{% trans 'Institutional capacity building of Local Governments in the field of project identification, formulation and implementation.' %}</div>
+        <div class="cover__profile red_start">{% trans 'Experience in Business Support and Market Scanning for foreign companies willing to enter the emergency market.' %}</div>
+        <div class="cover__profile">{% trans '29 years experience as an Expert/Consultant/Manager in various international projects, and commercial enterprises.' %}</div>
+        <div class="cover__profile red_start">{% trans 'Human resource development of local beneficiaries of the EU funded projects for ensuring sustainability and continuation of after-project activities.' %}</div>
+        <div class="cover__profile red_start">{% trans 'Advanced development of training manuals and execution of training seminars and workshops.' %}</div>
+        <div class="cover__profile red_start">{% trans 'Relevant experience in various Management fields: Development Strategies; Budgeting; Team building; Action Plans; Planning and Monitoring.' %}</div>
+        <div class="cover__profile red_start">{% trans 'Distant learning and obtaining a new profession and knowledge as Fullstack Developer based on Phyton.' %}</div>
       </div>
       <div class="cover__subsection">
         <div class="cover__red-box"></div>
@@ -354,6 +250,16 @@
       <!-- __________________EXPERIENCE_______________________ -->
 
       <div class="cover__timeline">
+        <div class="cover__box right">
+          <div class="cover__content">
+            <div>2024 - ...</div>
+            <a class="cover__position" href="{% url 'assignments' %}">
+              <span>{% trans 'Facilities Manager' %}</span>
+              <br /><br />
+              {% trans '(click for more information about Positions and Duties)' %}
+            </a>
+          </div>
+        </div>
         <div class="cover__box right">
           <div class="cover__content">
             <div>2018 - ...</div>
@@ -366,7 +272,7 @@
         </div>
         <div class="cover__box right">
           <div class="cover__content">
-            <div>2014 - ...</div>
+            <div>2014 - 2022</div>
             <a class="cover__position" href="{% url 'assignments' %}">
               <span>{% trans 'Manager' %}</span>
               <br /><br />
@@ -438,9 +344,7 @@
           <div class="cover__content">
             <div>1997 - 2000</div>
             <a class="cover__position" href="{% url 'assignments' %}">
-              <span
-                >{% trans 'Project Cycle Management Expert / Team Leader’s Counterpartner' %}</span
-              >
+              <span>{% trans 'Project Cycle Management Expert / Team Leader’s Counterpartner' %}</span>
               <br /><br />
               {% trans 'The Urals Tacis Technical Office, (Tacis TO finded by the EU) in Ekaterinburg, Russia' %}
             </a>
@@ -450,9 +354,7 @@
           <div class="cover__content">
             <div>1994 - 1997</div>
             <a class="cover__position" href="{% url 'assignments' %}">
-              <span>
-                {% trans 'Director of MPS Consulting and Investment Project Preparation Department' %}</span
-              >
+              <span> {% trans 'Director of MPS Consulting and Investment Project Preparation Department' %}</span>
               <br /><br />
               {% trans 'Management and Production Systems MPS Ltd. in Samara, Russia' %}
             </a>
@@ -462,9 +364,7 @@
           <div class="cover__content">
             <div>1995 - 2011 {% trans '(... meanwhile in between ...)' %}</div>
             <a class="cover__position" href="{% url 'assignments_st' %}">
-              <span
-                >{% trans 'Various international short-term assignments' %}</span
-              >
+              <span>{% trans 'Various international short-term assignments'%} </span>
             </a>
           </div>
         </div>
@@ -472,9 +372,7 @@
           <div class="cover__content">
             <div>1993 - 1994</div>
             <a class="cover__position" href="{% url 'assignments' %}">
-              <span
-                >{% trans 'Counterpart to the EU Management Training Expert' %}</span
-              >
+              <span> {% trans 'Counterpart to the EU Management Training Expert'%} </span>
               <br /><br />
               {% trans 'Tacis “EC Food Distribution Study” project in Samara, Russia' %}
             </a>
@@ -484,15 +382,10 @@
       <div class="cover__portfolio">
         <div class="cover__portfolio_image">
           <a href="{% url 'portfolio' %}">
-            <img
-              src="{% static 'cv/images/portfolio/Portfolio-red.png' %}"
-              alt="Portfolio icon"
-            />
+            <img src="{% static 'cv/images/portfolio/Portfolio-red.png' %}" alt="Portfolio icon" />
           </a>
         </div>
-        <a href="{% url 'portfolio' %}" class="cover__portfolio_title"
-          >{% trans 'Portfolio of completed works' %}</a
-        >
+        <a href="{% url 'portfolio' %}" class="cover__portfolio_title">{% trans 'Portfolio of completed works' %}</a>
       </div>
     </article>
   </section>

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 14:24+0500\n"
+"POT-Creation-Date: 2026-12-13 23:25+0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -29,9 +29,9 @@ msgid "Contractor"
 msgstr "Контрактор"
 
 #: .\cv\templates\cv\assignments.html:9
-#: .\cv\templates\cv\assignments.html:1686
-#: .\cv\templates\cv\assignments.html:2134
-#: .\cv\templates\cv\assignments.html:2253
+#: .\cv\templates\cv\assignments.html:1197
+#: .\cv\templates\cv\assignments.html:1508
+#: .\cv\templates\cv\assignments.html:1590
 msgid "Consortium Leader"
 msgstr "Лидер концорциума"
 
@@ -128,41 +128,102 @@ msgstr "Список семинаров"
 msgid "present"
 msgstr "на данный момент"
 
-#: .\cv\templates\cv\assignments.html:101
+#: .\cv\templates\cv\assignments.html:94
+msgid "Novokosulino-2"
+msgstr "ТСН Новокосулино-2"
+
+#: .\cv\templates\cv\assignments.html:97
+msgid "Razdolnaya str. 19, Novokosulino-2, 624055, Russia"
+msgstr "ул. Раздольная 19, Новокосулино-2, 624055, Россия"
+
+#: .\cv\templates\cv\assignments.html:103 .\cv\templates\cv\index.html:257
+msgid "Facilities Manager"
+msgstr "Завхоз"
+
+#: .\cv\templates\cv\assignments.html:109
+msgid ""
+"Maintenance of the grounds and common facilities: overseeing the cleaning of "
+"roads, driveways, playgrounds, and sports areas; managing solid waste "
+"removal (per existing contracts); and handling grass mowing and snow removal."
+msgstr "Содержание территории и общих объектов: контроль уборки дорог, проездов, детской и спортивной площадок, вывоза ТКО (в рамках договоров), покоса травы и уборки снега."
+
+#: .\cv\templates\cv\assignments.html:110
+msgid ""
+"Monitoring of utility networks and structures: conducting regular "
+"inspections of the security/gatehouse, utility buildings, access barriers, "
+"street lighting, and other shared infrastructure. "
+msgstr "Контроль инженерных сетей и зданий: регулярный осмотр сторожки КПП, хозпостроек, шлагбаума, уличного освещения и других общих коммуникаций."
+
+#: .\cv\templates\cv\assignments.html:111
+msgid ""
+"Minor repairs and maintenance: identifying malfunctions and organizing "
+"routine repairs—either by performing the work in-house or by engaging "
+"contractors, subject to approval by the board."
+msgstr "Мелкий ремонт и обслуживание: выявление поломок, организация текущего ремонта своими силами или привлечение подрядчиков по согласованию с правлением."
+
+#: .\cv\templates\cv\assignments.html:112
+msgid ""
+"Procurement and inventory management: purchasing supplies, consumables, "
+"tools, and materials within the limits of the approved budget; maintaining "
+"records, storage, and security of the association’s (TSN) property. "
+msgstr "Снабжение и учёт инвентаря: закупка хозтоваров, расходников, инструментов и материалов в рамках утверждённой сметы; учёт, хранение и сохранность имущества ТСН."
+
+#: .\cv\templates\cv\assignments.html:113
+msgid ""
+"Personnel management: assigning tasks to and supervising staff, including "
+"groundskeepers, general laborers, and security personnel."
+msgstr "Работа с персоналом: постановка задач и контроль рабочих, дворников, разнорабочих и сторожей."
+
+#: .\cv\templates\cv\assignments.html:114
+msgid ""
+"Coordination with contractors and residents: overseeing the work of service "
+"providers (such as electricians, waste collection services, or equipment "
+"repair technicians); receiving maintenance requests from residents and "
+"processing them in accordance with the association’s established procedures."
+msgstr "Взаимодействие с подрядчиками и жителями: присутствие при работах сервисных служб (электриков, вывоз мусора, ремонт техники), приём хозяйственных заявок от жителей и передача их в работу в рамках регламента ТСН."
+
+#: .\cv\templates\cv\assignments.html:115
+msgid ""
+"Reporting and safety: maintaining inspection logs, tracking the usage and "
+"write-off of materials and equipment, and ensuring compliance with fire "
+"safety and occupational health regulations across the association’s premises."
+msgstr "Отчётность и безопасность: ведение журналов осмотров, учёт списания материалов и инвентаря, контроль соблюдения правил пожарной безопасности и охраны труда на объектах товарищества."
+
+#: .\cv\templates\cv\assignments.html:167
 msgid "Optima Group Ltd."
 msgstr "ООО «Оптима Групп»"
 
-#: .\cv\templates\cv\assignments.html:106
+#: .\cv\templates\cv\assignments.html:170
 msgid "Radischev str. 10-27, Ekaterinburg, 620014, Russia"
 msgstr "ул. Радищева 10-27, Екатеринбург, 620014, Россия"
 
-#: .\cv\templates\cv\assignments.html:115 .\cv\templates\cv\index.html:371
+#: .\cv\templates\cv\assignments.html:176 .\cv\templates\cv\index.html:277
 msgid "Manager"
 msgstr "Менеджер"
 
-#: .\cv\templates\cv\assignments.html:122
-#: .\cv\templates\cv\assignments.html:1449
+#: .\cv\templates\cv\assignments.html:182
+#: .\cv\templates\cv\assignments.html:1040
 msgid "Development of Strategy for the company development;"
 msgstr "Разработка Стратегии развития компании;"
 
-#: .\cv\templates\cv\assignments.html:125
-#: .\cv\templates\cv\assignments.html:1452
+#: .\cv\templates\cv\assignments.html:183
+#: .\cv\templates\cv\assignments.html:1041
 msgid "Budgeting. Elaboration of business processes and business plans;"
 msgstr "Бюджетирование. Разработка бизнес-процессов и бизнес-планов;"
 
-#: .\cv\templates\cv\assignments.html:128
+#: .\cv\templates\cv\assignments.html:184
 msgid "Optimisation of capacity of storage facilities and stock;"
 msgstr "Оптимизация мощности складских помещений и товарного запаса"
 
-#: .\cv\templates\cv\assignments.html:131
-#: .\cv\templates\cv\assignments.html:1458
+#: .\cv\templates\cv\assignments.html:185
+#: .\cv\templates\cv\assignments.html:1043
 msgid "Monitoring of action plans aimed at increasing company profitability;"
 msgstr ""
 "Мониторинг выполнения планов мероприятий, направленных на повышение "
 "прибыльности компании;"
 
-#: .\cv\templates\cv\assignments.html:134
-#: .\cv\templates\cv\assignments.html:1461
+#: .\cv\templates\cv\assignments.html:186
+#: .\cv\templates\cv\assignments.html:1044
 msgid ""
 "Elaboration of action plans aimed at increasing company efficiency and "
 "effectiveness (marketing, advertising, personnel, special actions and etc.);"
@@ -171,13 +232,13 @@ msgstr ""
 "результативности компании (маркетинг, реклама, персонал, специальные акции и "
 "т.д.);"
 
-#: .\cv\templates\cv\assignments.html:137
-#: .\cv\templates\cv\assignments.html:1464
+#: .\cv\templates\cv\assignments.html:187
+#: .\cv\templates\cv\assignments.html:1045
 msgid "Organisation of efficient system of company management;"
 msgstr "Организация эффективной системы управления компанией;"
 
-#: .\cv\templates\cv\assignments.html:140
-#: .\cv\templates\cv\assignments.html:1467
+#: .\cv\templates\cv\assignments.html:188
+#: .\cv\templates\cv\assignments.html:1046
 msgid ""
 "Team building, including personnel selection and development of motivation "
 "system for personnel;"
@@ -185,16 +246,16 @@ msgstr ""
 "Формирование команды, включая подбор персонала и разработку системы "
 "мотивации персонала;"
 
-#: .\cv\templates\cv\assignments.html:143
-#: .\cv\templates\cv\assignments.html:1470
+#: .\cv\templates\cv\assignments.html:189
+#: .\cv\templates\cv\assignments.html:1047
 msgid ""
 "Development of action plan aimed at increasing qualification of personnel;"
 msgstr ""
 "Разработка плана мероприятий, направленных на повышение квалификации "
 "персонала;"
 
-#: .\cv\templates\cv\assignments.html:146
-#: .\cv\templates\cv\assignments.html:1473
+#: .\cv\templates\cv\assignments.html:190
+#: .\cv\templates\cv\assignments.html:1048
 msgid ""
 "Carrying out marketing activities aimed at surveying the market demand and "
 "competition and also aimed at attracting new clients;"
@@ -203,32 +264,32 @@ msgstr ""
 "потребителей и конкурентности рынка, а так же направленных на привлечение "
 "новых клиентов;"
 
-#: .\cv\templates\cv\assignments.html:149
-#: .\cv\templates\cv\assignments.html:1476
+#: .\cv\templates\cv\assignments.html:191
+#: .\cv\templates\cv\assignments.html:1049
 msgid "Development of planning and reporting system;"
 msgstr "Разработка системы планирования и отчётности;"
 
-#: .\cv\templates\cv\assignments.html:152
+#: .\cv\templates\cv\assignments.html:192
 msgid "Development of analytical reports for the company owner."
 msgstr "Разработка аналитических отчётов для владельца компании."
 
-#: .\cv\templates\cv\assignments.html:190
+#: .\cv\templates\cv\assignments.html:228
 msgid "home based assignment"
 msgstr "работа на дому"
 
-#: .\cv\templates\cv\assignments.html:217 .\cv\templates\cv\index.html:383
+#: .\cv\templates\cv\assignments.html:245 .\cv\templates\cv\index.html:289
 msgid "the USA"
 msgstr "США"
 
-#: .\cv\templates\cv\assignments.html:226
+#: .\cv\templates\cv\assignments.html:251
 msgid "Rater"
 msgstr "Оценщик"
 
-#: .\cv\templates\cv\assignments.html:233
+#: .\cv\templates\cv\assignments.html:257
 msgid "To rate the quality of search engine results"
 msgstr "Оценка качества результатов поисковых систем"
 
-#: .\cv\templates\cv\assignments.html:236
+#: .\cv\templates\cv\assignments.html:258
 msgid ""
 "With provided search query term that Internet users might enter into a "
 "search engine, the Internet assessor must visit a list of search results "
@@ -240,19 +301,19 @@ msgstr ""
 "результатов поиска и произвести оценку качества и степени ценности "
 "результатов поисковых систем для исходного запроса."
 
-#: .\cv\templates\cv\assignments.html:239
+#: .\cv\templates\cv\assignments.html:259
 msgid "To provide a written assessment of a particular website."
 msgstr "Предоставить письменную оценку конкретных вебсайтов."
 
-#: .\cv\templates\cv\assignments.html:305
+#: .\cv\templates\cv\assignments.html:315
 msgid "Mr. Ilia Belokriletsky, General Director"
 msgstr "Илья Белокрылецкий, генеральный директор"
 
-#: .\cv\templates\cv\assignments.html:319 .\cv\templates\cv\index.html:391
+#: .\cv\templates\cv\assignments.html:322 .\cv\templates\cv\index.html:297
 msgid "Regional Business Development Director"
 msgstr "Консультант по бизнес развитию и международным связям"
 
-#: .\cv\templates\cv\assignments.html:327
+#: .\cv\templates\cv\assignments.html:328
 msgid ""
 "Lead the regional office by managing daily operations, developing and "
 "executing growth strategy."
@@ -260,7 +321,7 @@ msgstr ""
 "Руководство региональным офисом, управление повседневной деятельностью, "
 "разработка и реализация стратегии роста."
 
-#: .\cv\templates\cv\assignments.html:330
+#: .\cv\templates\cv\assignments.html:329
 msgid ""
 "Create, develop and generate business expansion strategies for new markets "
 "in the region of responsibility."
@@ -268,7 +329,7 @@ msgstr ""
 "Создание, развитие и генерирование стратегии расширения бизнеса на новые "
 "рынки в регионе ответственности."
 
-#: .\cv\templates\cv\assignments.html:333
+#: .\cv\templates\cv\assignments.html:330
 msgid ""
 "Overview the elaboration, preparation, implementation and evaluation of "
 "special business projects."
@@ -276,7 +337,7 @@ msgstr ""
 "Обзор разработки, подготовки, реализации и оценки специальных бизнес-"
 "проектов."
 
-#: .\cv\templates\cv\assignments.html:336
+#: .\cv\templates\cv\assignments.html:331
 msgid ""
 "Present and sell company products and services to current and potential "
 "clients."
@@ -284,19 +345,19 @@ msgstr ""
 "Презентация и продажа продуктов и услуг компании существующим и "
 "потенциальным клиентам."
 
-#: .\cv\templates\cv\assignments.html:339
+#: .\cv\templates\cv\assignments.html:332
 msgid "Identify sales prospects and contact the accounts as assigned."
 msgstr ""
 "Определение перспективных продаж и установление контактов с соответствующими "
 "клиентами."
 
-#: .\cv\templates\cv\assignments.html:342
+#: .\cv\templates\cv\assignments.html:333
 msgid ""
 "Establish and maintain current client and potential client relationships."
 msgstr ""
 "Установление и поддержание отношений с текущими и потенциальными клиентами."
 
-#: .\cv\templates\cv\assignments.html:345
+#: .\cv\templates\cv\assignments.html:334
 msgid ""
 "Prepare action plans and schedules to identify specific targets and to "
 "project the number of contacts to be made."
@@ -304,31 +365,31 @@ msgstr ""
 "Подготовка Плана Действий и графиков для определения конкретных целей и "
 "прогнозирования количества контактов, которые необходимо установить."
 
-#: .\cv\templates\cv\assignments.html:348
+#: .\cv\templates\cv\assignments.html:335
 msgid "Prepare presentations, proposals and sales contracts."
 msgstr "Подготовка презентаций, предложений и договоров купли-продажи."
 
-#: .\cv\templates\cv\assignments.html:351
+#: .\cv\templates\cv\assignments.html:336
 msgid "Develop and maintain sales materials and current product knowledge."
 msgstr ""
 "Разработка и поддержание рекламных материалов и текущих знаний о продукции."
 
-#: .\cv\templates\cv\assignments.html:353
+#: .\cv\templates\cv\assignments.html:337
 msgid "Participate in marketing events."
 msgstr "Участие в маркетинговых мероприятиях."
 
-#: .\cv\templates\cv\assignments.html:355
+#: .\cv\templates\cv\assignments.html:338
 msgid ""
 "Coordinate company staff to accomplish the work required to complete sales."
 msgstr ""
 "Координация работы сотрудников компании для выполнения работ, необходимых "
 "для завершения продаж."
 
-#: .\cv\templates\cv\assignments.html:357
+#: .\cv\templates\cv\assignments.html:339
 msgid "Follow-up for collection of payment."
 msgstr "Последующие мероприятия по сбору оплаты."
 
-#: .\cv\templates\cv\assignments.html:359
+#: .\cv\templates\cv\assignments.html:340
 msgid ""
 "Monitor and report on market and competitor activities and provide relevant "
 "reports."
@@ -336,23 +397,23 @@ msgstr ""
 "Мониторинг и отчётность о деятельности рынка и конкурентов, а также "
 "предоставление соответствующих отчётов."
 
-#: .\cv\templates\cv\assignments.html:362
+#: .\cv\templates\cv\assignments.html:341
 msgid "Prepare a variety of progress monitoring and evaluation reports."
 msgstr "Подготовка различных отчётов о мониторинге и оценке прогресса."
 
-#: .\cv\templates\cv\assignments.html:421
+#: .\cv\templates\cv\assignments.html:393
 msgid "Netherlands Business Support Office (NBSO) in Ekaterinburg (RU)"
 msgstr "Офис поддержки бизнеса Нидерландов (NBSO) в Екатеринбурге (RU)"
 
-#: .\cv\templates\cv\assignments.html:444 .\cv\templates\cv\index.html:401
+#: .\cv\templates\cv\assignments.html:405 .\cv\templates\cv\index.html:307
 msgid "Deputy Representative"
 msgstr "Заместитель директора"
 
-#: .\cv\templates\cv\assignments.html:450
+#: .\cv\templates\cv\assignments.html:410
 msgid "OFFERING SUPPORT FOR TRADE AND INDUSTRY:"
 msgstr "ОКАЗАНИЯ ПОДДЕРЖКИ ТОРГОВЛИ И ПРОМЫШЛЕННОСТИ:"
 
-#: .\cv\templates\cv\assignments.html:453
+#: .\cv\templates\cv\assignments.html:412
 msgid ""
 "Provide individual Dutch companies with front-line information and guidance "
 "as they explore the market;"
@@ -360,7 +421,7 @@ msgstr ""
 "Предоставление голландским компаниям актуальной информации и рекомендаций по "
 "выходу на российский рынок;"
 
-#: .\cv\templates\cv\assignments.html:456
+#: .\cv\templates\cv\assignments.html:413
 msgid ""
 "Investigate export and investment alternatives and enhance opportunities in "
 "these areas for Dutch companies within the relevant jurisdiction;"
@@ -368,7 +429,7 @@ msgstr ""
 "Анализ альтернатив экспорта и инвестиций для увеличения возможностей для "
 "голландских компаний;"
 
-#: .\cv\templates\cv\assignments.html:459
+#: .\cv\templates\cv\assignments.html:414
 msgid ""
 "In the event of specific import requirements from the Netherlands, provide "
 "local companies with front-line information and guidance;"
@@ -376,7 +437,7 @@ msgstr ""
 "Предоставление местным компаниям актуальной информации о голландских "
 "предложениях;"
 
-#: .\cv\templates\cv\assignments.html:462
+#: .\cv\templates\cv\assignments.html:415
 msgid ""
 "Carry out standard trade duties, for example answering trade enquiries, "
 "providing addresses and other information and networking;"
@@ -384,17 +445,17 @@ msgstr ""
 "Выполнение стандартных обязанностей, например, отвечать на торговые запросы, "
 "предоставлять контактную и другую информацию и др.;"
 
-#: .\cv\templates\cv\assignments.html:465
+#: .\cv\templates\cv\assignments.html:416
 msgid "Record the activities carried out for companies in Matchbase."
 msgstr ""
 "Учёт деятельности в специализированной управленческой он-лайновой системе "
 "Matchbase."
 
-#: .\cv\templates\cv\assignments.html:468
+#: .\cv\templates\cv\assignments.html:418
 msgid "FACILITATING CONTACTS:"
 msgstr "СОДЕЙСТВИЯ В УСТАНОВЛЕНИИ КОНТАКТОВ:"
 
-#: .\cv\templates\cv\assignments.html:471
+#: .\cv\templates\cv\assignments.html:420
 msgid ""
 "Create and maintain a network of contacts within the district in order to "
 "acquire relevant information for Dutch trade and industry;"
@@ -402,7 +463,7 @@ msgstr ""
 "Создать и поддерживать сеть контактов в УрФО в целях получения необходимой "
 "информации для голландских компаний."
 
-#: .\cv\templates\cv\assignments.html:474
+#: .\cv\templates\cv\assignments.html:421
 msgid ""
 "this network should consist specifically of: municipal and provincial "
 "authorities, trade representative organisations, research and other types of "
@@ -415,11 +476,11 @@ msgstr ""
 "и коммунальные предприятия, а также компании, организации и учреждения, "
 "которые предоставляют услуги бухгалтеров, юристов, консультантов и т. д."
 
-#: .\cv\templates\cv\assignments.html:477
+#: .\cv\templates\cv\assignments.html:423
 msgid "PROGRAMME/PROJECT IMPLEMENTATION:"
 msgstr "РЕАЛИЗАЦИЯ ПРОЕКТОВ:"
 
-#: .\cv\templates\cv\assignments.html:480
+#: .\cv\templates\cv\assignments.html:425
 msgid ""
 "participation in identification missions and ToRs preparation for projects "
 "under PESP, PSOM, PSB, ORET/MILIEV, G2G, CPA, MATRA and other programmes;"
@@ -427,25 +488,25 @@ msgstr ""
 "Участие в определение потенциальных проектов и подготовки Тех.Заданий в "
 "рамках программ PESP, PSOM, PSB, ОRET/MILIEV, G2G, CPA, MATRA;"
 
-#: .\cv\templates\cv\assignments.html:483
+#: .\cv\templates\cv\assignments.html:426
 msgid "Assistance in implementation of projects on the regional level;"
 msgstr "Помощь в осуществлениb проектов на региональном уровне;"
 
-#: .\cv\templates\cv\assignments.html:486
+#: .\cv\templates\cv\assignments.html:427
 msgid ""
 "Participation in regular monitoring missions to the regions of the NBSO "
 "responsibility;"
 msgstr ""
 "Участие в регулярных мониторинговых миссиях в регионах ответственности НБСО;"
 
-#: .\cv\templates\cv\assignments.html:489
-#: .\cv\templates\cv\assignments.html:880
-#: .\cv\templates\cv\assignments.html:1098
-#: .\cv\templates\cv\assignments.html:1313
+#: .\cv\templates\cv\assignments.html:428
+#: .\cv\templates\cv\assignments.html:692
+#: .\cv\templates\cv\assignments.html:822
+#: .\cv\templates\cv\assignments.html:948
 msgid "Preparation of contributions for monitoring reports;"
 msgstr "Подготовка информации для мониторинговых отчётов;"
 
-#: .\cv\templates\cv\assignments.html:492
+#: .\cv\templates\cv\assignments.html:429
 msgid ""
 "Ex-post evaluation of completed projects in order to measure real impact and "
 "sustainability, at the request of the NL Agency and/or the Royal Embassy of "
@@ -454,11 +515,11 @@ msgstr ""
 "Оценка завершенных проектов в целях оценки реального воздействия и "
 "устойчивости, по запросу Агентства NL или посольства королевства Нидерланды."
 
-#: .\cv\templates\cv\assignments.html:495
+#: .\cv\templates\cv\assignments.html:431
 msgid "REPORTING:"
 msgstr "ОТЧЕТНОСТЬ:"
 
-#: .\cv\templates\cv\assignments.html:498
+#: .\cv\templates\cv\assignments.html:433
 msgid ""
 "Provide Dutch trade and industry and the NFTA with information about trade "
 "and partnership opportunities by filing reports on a regular basis "
@@ -473,7 +534,7 @@ msgstr ""
 "информации, которая может иметь отношение к голландской торговле и "
 "промышленности для включение в базу данных NFTA;"
 
-#: .\cv\templates\cv\assignments.html:501
+#: .\cv\templates\cv\assignments.html:434
 msgid ""
 "Identify and/or develop specific business prospects or leads for Dutch trade "
 "and industry and report on these to the NFTA;"
@@ -481,7 +542,7 @@ msgstr ""
 "Определение конкретных перспектив для голландского бизнеса, торговли и "
 "промышленности;"
 
-#: .\cv\templates\cv\assignments.html:504
+#: .\cv\templates\cv\assignments.html:435
 msgid ""
 "Provide the NFTA with monthly information reports on activities being "
 "carried out in support of Dutch and local companies (the monthly internal "
@@ -490,7 +551,7 @@ msgstr ""
 "Подготовка ежемесячных отчетов о проводимой деятельности по поддержке "
 "голландских и местных компаний (ежемесячная внутренняя отчётность);"
 
-#: .\cv\templates\cv\assignments.html:507
+#: .\cv\templates\cv\assignments.html:436
 msgid ""
 "Ex-post (in 6 months) evaluation of Individual Market Scans and Partnership "
 "Matchmaking for Dutch companies in order to measure the effect of the Market "
@@ -500,11 +561,11 @@ msgstr ""
 "рынка и поиска партнерства для голландских компаний в целях оценки "
 "расширения присутствия голландских компаний на российском рынке."
 
-#: .\cv\templates\cv\assignments.html:510
+#: .\cv\templates\cv\assignments.html:438
 msgid "EXPORT PROMOTION ACTIVITIES:"
 msgstr "ПРОДВИЖЕНИЕ ЭКСПОРТА:"
 
-#: .\cv\templates\cv\assignments.html:513
+#: .\cv\templates\cv\assignments.html:440
 msgid ""
 "Help to organise promotion activities (known as \"Holland Promotion\"), both "
 "within and outside the context of the NFTA programmes (including PPP, UP);"
@@ -512,7 +573,7 @@ msgstr ""
 "Помощь в организации рекламных мероприятий (известных как «Продвижение "
 "Голландии») как в рамках, так и за пределами программ NFTA (включая PPP, UP);"
 
-#: .\cv\templates\cv\assignments.html:516
+#: .\cv\templates\cv\assignments.html:441
 msgid ""
 "Indicate in good time which promotion activities falling under \"Holland "
 "Promotion\" have been targeted by describing them in the annual working plan "
@@ -522,7 +583,7 @@ msgstr ""
 "«Продвижение Голландии», являются целевыми, описав их в годовом рабочем "
 "плане, чтобы обеспечить поддержку NFTA на ранней стадии;"
 
-#: .\cv\templates\cv\assignments.html:519
+#: .\cv\templates\cv\assignments.html:442
 msgid ""
 "Provide local companies, institutions and government organisations with "
 "information on the Dutch economy and the segments into which it is divided, "
@@ -533,7 +594,7 @@ msgstr ""
 "голландской экономике и её секторах, в частности, в виде рекламных и промо "
 "материалов;"
 
-#: .\cv\templates\cv\assignments.html:522
+#: .\cv\templates\cv\assignments.html:443
 msgid ""
 "Help to organise meetings and/or seminars focusing on sharing information "
 "and promoting trade."
@@ -541,40 +602,40 @@ msgstr ""
 "Помощь в организации встреч и семинаров, направленных на обмен информацией и "
 "содействие развитию торговли."
 
-#: .\cv\templates\cv\assignments.html:582
-#: .\cv\templates\cv\assignments.html:697
+#: .\cv\templates\cv\assignments.html:495
+#: .\cv\templates\cv\assignments.html:574
 msgid "Non-commercial organisation \"International Foundation – Legacy\""
 msgstr "Некоммерческая организация «Международный фонд – Достояние»"
 
-#: .\cv\templates\cv\assignments.html:588
-#: .\cv\templates\cv\assignments.html:703
+#: .\cv\templates\cv\assignments.html:499
+#: .\cv\templates\cv\assignments.html:578
 msgid "Mrs. Valentina Metaeva, Managing Director"
 msgstr "Валентина Метаева, директор,"
 
-#: .\cv\templates\cv\assignments.html:591
-#: .\cv\templates\cv\assignments.html:706
+#: .\cv\templates\cv\assignments.html:500
+#: .\cv\templates\cv\assignments.html:579
 msgid "str. Mira 28-340, Ekaterinburg 620002, Russia"
 msgstr "ул. Мира 28-340, Екатеринбург 620002, Россия"
 
-#: .\cv\templates\cv\assignments.html:601 .\cv\templates\cv\index.html:411
+#: .\cv\templates\cv\assignments.html:506 .\cv\templates\cv\index.html:317
 msgid "Director of Fundraising Department"
 msgstr "Директор департамента фандрайзинга"
 
-#: .\cv\templates\cv\assignments.html:607
+#: .\cv\templates\cv\assignments.html:511
 msgid "Managing team of 6 experts."
 msgstr "Управление командой из 6 специалистов."
 
-#: .\cv\templates\cv\assignments.html:610
+#: .\cv\templates\cv\assignments.html:513
 msgid ""
 "Participation in the development, implementation and evaluation of assigned "
 "projects."
 msgstr "Участие в разработке, реализации и оценке проектов."
 
-#: .\cv\templates\cv\assignments.html:613
+#: .\cv\templates\cv\assignments.html:514
 msgid "Monitoring and analysis of projects development."
 msgstr "Мониторинг и анализ проектной деятельности"
 
-#: .\cv\templates\cv\assignments.html:616
+#: .\cv\templates\cv\assignments.html:515
 msgid ""
 "Identification of problems and issues to be addressed and proposal of "
 "possible Concept Notes."
@@ -582,7 +643,7 @@ msgstr ""
 "Определение проблем и сфер, в которых могут быть разработаны проектные "
 "предложения."
 
-#: .\cv\templates\cv\assignments.html:619
+#: .\cv\templates\cv\assignments.html:516
 msgid ""
 "Provision of the requisite substantive support to consultative and other "
 "meetings and conferences."
@@ -590,7 +651,7 @@ msgstr ""
 "Предоставление консультационной поддержки во время организации и проведения "
 "различных встреч, дискуссий, конференций."
 
-#: .\cv\templates\cv\assignments.html:622
+#: .\cv\templates\cv\assignments.html:517
 msgid ""
 "Coordination of activities related to budget and funding and preparation of "
 "related documents/reports."
@@ -598,7 +659,7 @@ msgstr ""
 "Координация деятельности, касающейся бюджета проектов и финансирования, "
 "подготовка соответствующей документации и отчётов."
 
-#: .\cv\templates\cv\assignments.html:625
+#: .\cv\templates\cv\assignments.html:518
 msgid ""
 "Monitoring of financial resources utilised to implement activities in "
 "accordance with the project’s budget and allotments issued."
@@ -606,7 +667,7 @@ msgstr ""
 "Мониторинг финансовых ресурсов, утилизированных на выполнение проектной "
 "деятельности, на соответствие статьям бюджета."
 
-#: .\cv\templates\cv\assignments.html:628
+#: .\cv\templates\cv\assignments.html:519
 msgid ""
 "Implementation of procedures to ensure that financial management controls "
 "are consistent with various donors’ policies and practices, and provide "
@@ -615,11 +676,11 @@ msgstr ""
 "Реализация процедур, обеспечивающих соответствие финансового контроля "
 "существующим нормам и правилам различных донорских организаций."
 
-#: .\cv\templates\cv\assignments.html:631
+#: .\cv\templates\cv\assignments.html:520
 msgid "Assistance in the mobilisation of resources for project activities."
 msgstr "Помощь в мобилизации ресурсов для проектной деятельности."
 
-#: .\cv\templates\cv\assignments.html:634
+#: .\cv\templates\cv\assignments.html:521
 msgid ""
 "Ex-post evaluation of completed projects in order to measure real impact and "
 "sustainability."
@@ -627,7 +688,7 @@ msgstr ""
 "Послепроектная оценка завершенных проектов с целью измерения реального "
 "воздействия и устойчивости."
 
-#: .\cv\templates\cv\assignments.html:637
+#: .\cv\templates\cv\assignments.html:522
 msgid ""
 "Manage the Department office space and oversee the identification of office "
 "needs and the maintenance of equipment, software and systems, coordinating "
@@ -642,11 +703,11 @@ msgstr ""
 "фандрайзингу (сбору средств). Выполнение других сопутствующих задач по мере "
 "необходимости."
 
-#: .\cv\templates\cv\assignments.html:716
+#: .\cv\templates\cv\assignments.html:585
 msgid "Chief Advisor, Trainer"
 msgstr "Ведущий специалист, тренер"
 
-#: .\cv\templates\cv\assignments.html:724
+#: .\cv\templates\cv\assignments.html:591
 msgid ""
 "Provision of assistance to the Local Civil Society Institutions in the "
 "development of their project concepts and preparation of project proposals "
@@ -656,7 +717,7 @@ msgstr ""
 "концепций проектов и подготовке проектных предложений для различных программ "
 "ЕС."
 
-#: .\cv\templates\cv\assignments.html:727
+#: .\cv\templates\cv\assignments.html:592
 msgid ""
 "Development of curricula, training materials (manual for participants, "
 "presentation slides, set of hand-outs and sets of practical exercises), "
@@ -669,7 +730,7 @@ msgstr ""
 "обучении для 3-хдневного тренинга «Повышение конкурентоспособности "
 "предприятий малого бизнеса»"
 
-#: .\cv\templates\cv\assignments.html:730
+#: .\cv\templates\cv\assignments.html:593
 msgid ""
 "Execution of 8 Training Seminars \"Increasing competitive capacity of small "
 "business enterprises\" in the framework of the regional state programme "
@@ -684,7 +745,7 @@ msgstr ""
 "Свердловской области (лот № 2, утверждено правительственным постановлением № "
 "13 от 23.01.2007)"
 
-#: .\cv\templates\cv\assignments.html:790
+#: .\cv\templates\cv\assignments.html:645
 msgid ""
 "The Tacis Local Support Office, EuropeAid 120963/C/SV/RU \"Support to the "
 "National Coordinating Unit, RF\""
@@ -692,47 +753,47 @@ msgstr ""
 "Программа сотрудничества «ЕС-Россия», проект EuropeAid «Поддержка "
 "Национальному Координационному Бюро Поддержки, РФ»"
 
-#: .\cv\templates\cv\assignments.html:807
-#: .\cv\templates\cv\assignments.html:1234
-#: .\cv\templates\cv\assignments.html:1559
+#: .\cv\templates\cv\assignments.html:655
+#: .\cv\templates\cv\assignments.html:911
+#: .\cv\templates\cv\assignments.html:1113
 msgid "Dr. Dimitris Bakolas, President"
 msgstr "доктор Димитрис Баколас, президент"
 
-#: .\cv\templates\cv\assignments.html:821
-#: .\cv\templates\cv\assignments.html:1037
-#: .\cv\templates\cv\assignments.html:1248 .\cv\templates\cv\index.html:431
+#: .\cv\templates\cv\assignments.html:663
+#: .\cv\templates\cv\assignments.html:793
+#: .\cv\templates\cv\assignments.html:919 .\cv\templates\cv\index.html:337
 msgid "Regional Director"
 msgstr "Региональный Директор"
 
-#: .\cv\templates\cv\assignments.html:827
-#: .\cv\templates\cv\assignments.html:1043
-#: .\cv\templates\cv\assignments.html:1254
+#: .\cv\templates\cv\assignments.html:668
+#: .\cv\templates\cv\assignments.html:798
+#: .\cv\templates\cv\assignments.html:924
 msgid "Managing team of 4 experts."
 msgstr "Управление командой из 4 специалистов."
 
-#: .\cv\templates\cv\assignments.html:829
-#: .\cv\templates\cv\assignments.html:1045
-#: .\cv\templates\cv\assignments.html:1256
+#: .\cv\templates\cv\assignments.html:669
+#: .\cv\templates\cv\assignments.html:799
+#: .\cv\templates\cv\assignments.html:925
 msgid "Capacity building for Project Identification and Design."
 msgstr "Развитие возможностей для определения и подготовки проектов;"
 
-#: .\cv\templates\cv\assignments.html:831
-#: .\cv\templates\cv\assignments.html:1048
-#: .\cv\templates\cv\assignments.html:1259
-#: .\cv\templates\cv\assignments.html:1297
+#: .\cv\templates\cv\assignments.html:670
+#: .\cv\templates\cv\assignments.html:800
+#: .\cv\templates\cv\assignments.html:926
+#: .\cv\templates\cv\assignments.html:942
 msgid "Support to the National Coordinating Unit (NCU):"
 msgstr "Поддержка Национальному Координационному Бюро (НКБ):"
 
-#: .\cv\templates\cv\assignments.html:834
-#: .\cv\templates\cv\assignments.html:1052
-#: .\cv\templates\cv\assignments.html:1263
+#: .\cv\templates\cv\assignments.html:672
+#: .\cv\templates\cv\assignments.html:802
+#: .\cv\templates\cv\assignments.html:928
 msgid ""
 "Identification and recording of potential local beneficiaries and projects;"
 msgstr "Определение и взаимодействие с местными бенефициарами и проектами ЕС;"
 
-#: .\cv\templates\cv\assignments.html:837
-#: .\cv\templates\cv\assignments.html:1055
-#: .\cv\templates\cv\assignments.html:1266
+#: .\cv\templates\cv\assignments.html:673
+#: .\cv\templates\cv\assignments.html:803
+#: .\cv\templates\cv\assignments.html:929
 msgid ""
 "Check that the proposals for EU programmes Calls for Proposals meet the "
 "required standards of quality (Pre-assessment of the concept notes and "
@@ -743,26 +804,26 @@ msgstr ""
 "концептуальных записок и проектных предложений для программ IBPP, EIDHR и "
 "Tempus);"
 
-#: .\cv\templates\cv\assignments.html:839
-#: .\cv\templates\cv\assignments.html:1057
+#: .\cv\templates\cv\assignments.html:674
+#: .\cv\templates\cv\assignments.html:804
 msgid "Evaluation of project proposals."
 msgstr "Оценка проектных предложений."
 
-#: .\cv\templates\cv\assignments.html:841
-#: .\cv\templates\cv\assignments.html:889
-#: .\cv\templates\cv\assignments.html:904
-#: .\cv\templates\cv\assignments.html:1059
-#: .\cv\templates\cv\assignments.html:1107
-#: .\cv\templates\cv\assignments.html:1122
-#: .\cv\templates\cv\assignments.html:1272
-#: .\cv\templates\cv\assignments.html:1322
-#: .\cv\templates\cv\assignments.html:1337
+#: .\cv\templates\cv\assignments.html:676
+#: .\cv\templates\cv\assignments.html:696
+#: .\cv\templates\cv\assignments.html:703
+#: .\cv\templates\cv\assignments.html:806
+#: .\cv\templates\cv\assignments.html:826
+#: .\cv\templates\cv\assignments.html:833
+#: .\cv\templates\cv\assignments.html:932
+#: .\cv\templates\cv\assignments.html:952
+#: .\cv\templates\cv\assignments.html:959
 msgid "Support to local stakeholders:"
 msgstr "Поддержка местных заинтересованных сторон:"
 
-#: .\cv\templates\cv\assignments.html:844
-#: .\cv\templates\cv\assignments.html:1062
-#: .\cv\templates\cv\assignments.html:1275
+#: .\cv\templates\cv\assignments.html:678
+#: .\cv\templates\cv\assignments.html:808
+#: .\cv\templates\cv\assignments.html:934
 msgid ""
 "Policy advice to Regional Governments and relevant Ministries and "
 "Departments in the area of programming and cooperation with international "
@@ -772,17 +833,17 @@ msgstr ""
 "министерствам и ведомствам в области разработки программ и сотрудничества с "
 "международными донорами."
 
-#: .\cv\templates\cv\assignments.html:847
-#: .\cv\templates\cv\assignments.html:1065
-#: .\cv\templates\cv\assignments.html:1278
+#: .\cv\templates\cv\assignments.html:679
+#: .\cv\templates\cv\assignments.html:809
+#: .\cv\templates\cv\assignments.html:935
 msgid ""
 "Advice to the potential Beneficiaries on the project concept elaboration;"
 msgstr ""
 "Консультирование потенциальных Бенефициаров по разработке концепций проектов;"
 
-#: .\cv\templates\cv\assignments.html:850
-#: .\cv\templates\cv\assignments.html:1068
-#: .\cv\templates\cv\assignments.html:1281
+#: .\cv\templates\cv\assignments.html:680
+#: .\cv\templates\cv\assignments.html:810
+#: .\cv\templates\cv\assignments.html:936
 msgid ""
 "Assistance to the potential Beneficiaries in the development of their "
 "project proposals for various Tacis programmes;"
@@ -790,8 +851,8 @@ msgstr ""
 "Помощь потенциальным Бенефициарам в разработке их проектных предложений для "
 "различных программ Тасис;"
 
-#: .\cv\templates\cv\assignments.html:853
-#: .\cv\templates\cv\assignments.html:1071
+#: .\cv\templates\cv\assignments.html:681
+#: .\cv\templates\cv\assignments.html:811
 msgid ""
 "Training courses on Project Cycle Management and Economic-Financial Analysis "
 "for local beneficiary institutions;"
@@ -799,9 +860,9 @@ msgstr ""
 "Учебные курсы по управлению проектным циклом и экономико-финансовому анализу "
 "для местных учреждений-бенефициаров"
 
-#: .\cv\templates\cv\assignments.html:856
-#: .\cv\templates\cv\assignments.html:1074
-#: .\cv\templates\cv\assignments.html:1287
+#: .\cv\templates\cv\assignments.html:682
+#: .\cv\templates\cv\assignments.html:812
+#: .\cv\templates\cv\assignments.html:938
 msgid ""
 "Training courses on Project Proposal Assessment and Project Implementation "
 "Management for local beneficiaries implementing local and international "
@@ -811,26 +872,26 @@ msgstr ""
 "проектов для местных бенефициаров, реализующих местные и международные "
 "проекты в регионе;"
 
-#: .\cv\templates\cv\assignments.html:859
-#: .\cv\templates\cv\assignments.html:1077
-#: .\cv\templates\cv\assignments.html:1290
+#: .\cv\templates\cv\assignments.html:683
+#: .\cv\templates\cv\assignments.html:813
+#: .\cv\templates\cv\assignments.html:939
 msgid "Support to potential beneficiaries in submitting applications."
 msgstr "Поддержка потенциальных бенефициаров при подаче заявок."
 
-#: .\cv\templates\cv\assignments.html:863
-#: .\cv\templates\cv\assignments.html:1081
-#: .\cv\templates\cv\assignments.html:1294
+#: .\cv\templates\cv\assignments.html:685
+#: .\cv\templates\cv\assignments.html:815
+#: .\cv\templates\cv\assignments.html:941
 msgid "Support to Project Implementation"
 msgstr "Поддержка реализации проекта"
 
-#: .\cv\templates\cv\assignments.html:865
-#: .\cv\templates\cv\assignments.html:1083
+#: .\cv\templates\cv\assignments.html:686
+#: .\cv\templates\cv\assignments.html:816
 msgid "Support to the NCU:"
 msgstr "Поддержка НКБ:"
 
-#: .\cv\templates\cv\assignments.html:868
-#: .\cv\templates\cv\assignments.html:1086
-#: .\cv\templates\cv\assignments.html:1301
+#: .\cv\templates\cv\assignments.html:688
+#: .\cv\templates\cv\assignments.html:818
+#: .\cv\templates\cv\assignments.html:944
 msgid ""
 "Monthly and quarterly analysis of information and preparation of Reviews on "
 "local political, economic and social developments in the region;"
@@ -838,9 +899,9 @@ msgstr ""
 "Ежемесячный и ежеквартальный анализ информации и подготовка обзоров местных "
 "политических, экономических и социальных событий в регионе;"
 
-#: .\cv\templates\cv\assignments.html:871
-#: .\cv\templates\cv\assignments.html:1089
-#: .\cv\templates\cv\assignments.html:1304
+#: .\cv\templates\cv\assignments.html:689
+#: .\cv\templates\cv\assignments.html:819
+#: .\cv\templates\cv\assignments.html:945
 msgid ""
 "Organisational and logistic support for visits of the CEC and the Delegation "
 "officials in the regions;"
@@ -848,9 +909,9 @@ msgstr ""
 "Организационное и логистическое обеспечение визитов представителей "
 "Еврокомиссии и представителей Делегации ЕС в регионы;"
 
-#: .\cv\templates\cv\assignments.html:874
-#: .\cv\templates\cv\assignments.html:1092
-#: .\cv\templates\cv\assignments.html:1307
+#: .\cv\templates\cv\assignments.html:690
+#: .\cv\templates\cv\assignments.html:820
+#: .\cv\templates\cv\assignments.html:946
 msgid ""
 "Support on the establishment of proper lines of communication between the "
 "LSO, the NCU, the EC Delegation in Moscow, on the one hand, and the "
@@ -862,18 +923,18 @@ msgstr ""
 "учреждениями-бенефициарами и подрядчиками, реализующими текущие проекты "
 "Тасис в регионе, с другой стороны;"
 
-#: .\cv\templates\cv\assignments.html:877
-#: .\cv\templates\cv\assignments.html:1095
-#: .\cv\templates\cv\assignments.html:1310
+#: .\cv\templates\cv\assignments.html:691
+#: .\cv\templates\cv\assignments.html:821
+#: .\cv\templates\cv\assignments.html:947
 msgid ""
 "Participation in regular monitoring missions to the regions of the LSO "
 "coverage;"
 msgstr ""
 "Участие в регулярных мониторинговых миссиях в регионах ответственности РБП;"
 
-#: .\cv\templates\cv\assignments.html:883
-#: .\cv\templates\cv\assignments.html:1101
-#: .\cv\templates\cv\assignments.html:1316
+#: .\cv\templates\cv\assignments.html:693
+#: .\cv\templates\cv\assignments.html:823
+#: .\cv\templates\cv\assignments.html:949
 msgid ""
 "Ex-post evaluation of completed projects in order to measure real impact and "
 "sustainability, at the request of the NCU and/or the CEC Delegation in "
@@ -883,9 +944,9 @@ msgstr ""
 "воздействия и устойчивости, по запросу НКБ и/или Представительства ЕК в "
 "Москве;"
 
-#: .\cv\templates\cv\assignments.html:886
-#: .\cv\templates\cv\assignments.html:1104
-#: .\cv\templates\cv\assignments.html:1319
+#: .\cv\templates\cv\assignments.html:694
+#: .\cv\templates\cv\assignments.html:824
+#: .\cv\templates\cv\assignments.html:950
 msgid ""
 "Preparation of quarterly review of Lessons Learnt in Project Implementation "
 "in the regions of the LSO responsibility."
@@ -893,9 +954,9 @@ msgstr ""
 "Подготовка ежеквартального обзора уроков, извлеченных из реализации проектов "
 "в регионах ответственности РБП."
 
-#: .\cv\templates\cv\assignments.html:892
-#: .\cv\templates\cv\assignments.html:1110
-#: .\cv\templates\cv\assignments.html:1325
+#: .\cv\templates\cv\assignments.html:698
+#: .\cv\templates\cv\assignments.html:828
+#: .\cv\templates\cv\assignments.html:954
 msgid ""
 "Maintenance of a full database on EU and other donor projects in order to "
 "keep corporative memory on donors’ activities in the regions;"
@@ -903,9 +964,9 @@ msgstr ""
 "Ведение полной базы данных по проектам ЕС и других доноров с целью "
 "сохранения корпоративной памяти о деятельности доноров в регионах;"
 
-#: .\cv\templates\cv\assignments.html:895
-#: .\cv\templates\cv\assignments.html:1113
-#: .\cv\templates\cv\assignments.html:1328
+#: .\cv\templates\cv\assignments.html:699
+#: .\cv\templates\cv\assignments.html:829
+#: .\cv\templates\cv\assignments.html:955
 msgid ""
 "Communication and co-ordination among EU projects and among other donor "
 "projects for ensuring synergy effect in the areas of intervention."
@@ -913,14 +974,14 @@ msgstr ""
 "Коммуникация и координация между проектами ЕС и другими донорскими проектами "
 "для обеспечения синергетического эффекта в областях сотрудничества."
 
-#: .\cv\templates\cv\assignments.html:899
-#: .\cv\templates\cv\assignments.html:1117
-#: .\cv\templates\cv\assignments.html:1332
+#: .\cv\templates\cv\assignments.html:701
+#: .\cv\templates\cv\assignments.html:831
+#: .\cv\templates\cv\assignments.html:957
 msgid "Information and dissemination"
 msgstr "Информация и распространение"
 
-#: .\cv\templates\cv\assignments.html:902
-#: .\cv\templates\cv\assignments.html:1120
+#: .\cv\templates\cv\assignments.html:702
+#: .\cv\templates\cv\assignments.html:832
 msgid ""
 "Support to the NCU: Regular information about relevant events planned and "
 "implemented."
@@ -928,9 +989,9 @@ msgstr ""
 "Поддержка НКБ: Регулярное информирование о планируемых и проходящих "
 "мероприятиях в регионах."
 
-#: .\cv\templates\cv\assignments.html:907
-#: .\cv\templates\cv\assignments.html:1125
-#: .\cv\templates\cv\assignments.html:1340
+#: .\cv\templates\cv\assignments.html:705
+#: .\cv\templates\cv\assignments.html:835
+#: .\cv\templates\cv\assignments.html:961
 msgid ""
 "Maintenance and expansion of extensive relations with Regional Governments "
 "and relevant Ministries and Departments including establishing a network of "
@@ -940,9 +1001,9 @@ msgstr ""
 "и соответствующими министерствами и ведомствами, включая создание сети "
 "«контактных лиц»;"
 
-#: .\cv\templates\cv\assignments.html:910
-#: .\cv\templates\cv\assignments.html:1128
-#: .\cv\templates\cv\assignments.html:1343
+#: .\cv\templates\cv\assignments.html:706
+#: .\cv\templates\cv\assignments.html:836
+#: .\cv\templates\cv\assignments.html:962
 msgid ""
 "Information to potential beneficiaries on application and selection "
 "procedures;"
@@ -950,10 +1011,10 @@ msgstr ""
 "Информирование потенциальных заявителей о подготовке проектных предложений и "
 "отборочных процедурах."
 
-#: .\cv\templates\cv\assignments.html:913
-#: .\cv\templates\cv\assignments.html:1131
-#: .\cv\templates\cv\assignments.html:1346
-#: .\cv\templates\cv\assignments.html:1594
+#: .\cv\templates\cv\assignments.html:707
+#: .\cv\templates\cv\assignments.html:837
+#: .\cv\templates\cv\assignments.html:963
+#: .\cv\templates\cv\assignments.html:1132
 msgid ""
 "Maintenance of the regional database with the monitoring and evaluation "
 "reports of the projects implemented in the regions of the LSO responsibility"
@@ -961,9 +1022,9 @@ msgstr ""
 "Ведение региональной базы данных с отчетами по мониторингу и оценке "
 "проектов, реализуемых в регионах ответственности РБП."
 
-#: .\cv\templates\cv\assignments.html:916
-#: .\cv\templates\cv\assignments.html:1134
-#: .\cv\templates\cv\assignments.html:1349
+#: .\cv\templates\cv\assignments.html:708
+#: .\cv\templates\cv\assignments.html:838
+#: .\cv\templates\cv\assignments.html:964
 msgid ""
 "Organisation and participation in various events (seminars, conferences, "
 "Round Tables, etc)."
@@ -971,15 +1032,15 @@ msgstr ""
 "Организация и участие в различных мероприятиях (семинарах, конференциях, "
 "«Круглых столах» и др.)."
 
-#: .\cv\templates\cv\assignments.html:919
-#: .\cv\templates\cv\assignments.html:1137
-#: .\cv\templates\cv\assignments.html:1352
+#: .\cv\templates\cv\assignments.html:710
+#: .\cv\templates\cv\assignments.html:840
+#: .\cv\templates\cv\assignments.html:966
 msgid "Facilitation"
 msgstr "Содействие"
 
-#: .\cv\templates\cv\assignments.html:922
-#: .\cv\templates\cv\assignments.html:1140
-#: .\cv\templates\cv\assignments.html:1355
+#: .\cv\templates\cv\assignments.html:712
+#: .\cv\templates\cv\assignments.html:842
+#: .\cv\templates\cv\assignments.html:968
 msgid ""
 "Assistance to the European Commission, the EC Delegation in Moscow and the "
 "National Coordinating Unit in the organisation and implementation of "
@@ -989,9 +1050,9 @@ msgstr ""
 "Национальному Координационному Бюро (НКБ) в организации и проведении "
 "оценочных миссий в регионах;"
 
-#: .\cv\templates\cv\assignments.html:925
-#: .\cv\templates\cv\assignments.html:1143
-#: .\cv\templates\cv\assignments.html:1358
+#: .\cv\templates\cv\assignments.html:713
+#: .\cv\templates\cv\assignments.html:843
+#: .\cv\templates\cv\assignments.html:969
 msgid ""
 "Assistance to the EC Delegation in Moscow and the Tacis Monitoring Unit in "
 "monitoring the implementation of running projects in the regions."
@@ -999,8 +1060,8 @@ msgstr ""
 "Содействие Представительству ЕС в Москве и Отделу мониторинга Тасис в "
 "мониторинге реализации текущих проектов в регионах."
 
-#: .\cv\templates\cv\assignments.html:929
-#: .\cv\templates\cv\assignments.html:1147
+#: .\cv\templates\cv\assignments.html:715
+#: .\cv\templates\cv\assignments.html:845
 msgid ""
 "Specific training of Russian counterpart staff for ensuring the project "
 "sustainability"
@@ -1008,15 +1069,15 @@ msgstr ""
 "Специальное обучение сотрудников российских партнеров для обеспечения "
 "устойчивости проекта"
 
-#: .\cv\templates\cv\assignments.html:933
-#: .\cv\templates\cv\assignments.html:1151
+#: .\cv\templates\cv\assignments.html:717
+#: .\cv\templates\cv\assignments.html:847
 msgid ""
 "Training of the LSO counterpart staff for the use of the Tacis procedures "
 "and systems;"
 msgstr "Обучение сотрудников РБП использованию процедур и систем Тасис;"
 
-#: .\cv\templates\cv\assignments.html:936
-#: .\cv\templates\cv\assignments.html:1154
+#: .\cv\templates\cv\assignments.html:718
+#: .\cv\templates\cv\assignments.html:848
 msgid ""
 "Training of the LSO counterpart staff for the use of the Project Cycle "
 "Management, Economic-Financial Analysis, Project Proposal Assessment and "
@@ -1026,23 +1087,23 @@ msgstr ""
 "проектным циклом, экономико-финансового анализа, оценки проектных "
 "предложений и управления реализацией проекта."
 
-#: .\cv\templates\cv\assignments.html:940
-#: .\cv\templates\cv\assignments.html:1158
-#: .\cv\templates\cv\assignments.html:1362
+#: .\cv\templates\cv\assignments.html:720
+#: .\cv\templates\cv\assignments.html:850
+#: .\cv\templates\cv\assignments.html:971
 msgid "Development of standardised LSOs products, services and tools."
 msgstr "Разработка стандартизированных продуктов, услуг и инструментов РБП."
 
-#: .\cv\templates\cv\assignments.html:999
+#: .\cv\templates\cv\assignments.html:771
 msgid "EuropeAid \"Policy Support to the National Coordinating Unit\""
 msgstr ""
 "Программа сотрудничества «ЕС-Россия», проект EuropeAid “Поддержка "
 "Национальному Координационному Бюро”,"
 
-#: .\cv\templates\cv\assignments.html:1027
+#: .\cv\templates\cv\assignments.html:787
 msgid "Mr. Sergios Halkidis, Project Manager"
 msgstr "Сергиос Халкидис, менеджер проекта"
 
-#: .\cv\templates\cv\assignments.html:1217
+#: .\cv\templates\cv\assignments.html:901
 msgid ""
 "The Tacis Local Support Office, EuropeAid/114754/D/SV/RU \"Enhancing the "
 "Capacity of the Local Support Offices Network, RF\""
@@ -1050,11 +1111,11 @@ msgstr ""
 "Программа сотрудничества «ЕС-Россия», проект EuropeAid/114754/D/SV/RU "
 "«Расширение возможностей сети Региональных Бюро Поддержки (РБП), РФ» "
 
-#: .\cv\templates\cv\assignments.html:1269
+#: .\cv\templates\cv\assignments.html:930
 msgid "Assistance for assessment and evaluation of project proposals."
 msgstr "Помощь в оценке проектных предложений."
 
-#: .\cv\templates\cv\assignments.html:1284
+#: .\cv\templates\cv\assignments.html:937
 msgid ""
 "Training courses on Project Cycle Management and Economic-Financial Analysis "
 "for local beneficiary institutions"
@@ -1062,7 +1123,7 @@ msgstr ""
 "Учебные курсы по управлению проектным циклом и экономико-финансовому анализу "
 "для местных учреждений-бенефициаров"
 
-#: .\cv\templates\cv\assignments.html:1335
+#: .\cv\templates\cv\assignments.html:958
 msgid ""
 "Support to the National Coordinating Unit (NCU):Regular information about "
 "relevant events planned and implemented."
@@ -1071,35 +1132,35 @@ msgstr ""
 "информирование о соответствующих запланированных и реализованных "
 "мероприятиях."
 
-#: .\cv\templates\cv\assignments.html:1421
+#: .\cv\templates\cv\assignments.html:1022
 msgid "Joint-Stock Company \"SAMIX Ekaterinburg\""
 msgstr "Закрытое акционерное общество «Самикс-Екатеринбург»"
 
-#: .\cv\templates\cv\assignments.html:1427
+#: .\cv\templates\cv\assignments.html:1026
 msgid "Mrs. Irina Kovalyova, Deputy Director"
 msgstr "Ирина Ковалёва, заместитель директора"
 
-#: .\cv\templates\cv\assignments.html:1430
+#: .\cv\templates\cv\assignments.html:1027
 msgid "per. Severniy 5, Ekaterinburg, Russia,"
 msgstr "пер. Северный 5, Екатеринбург, Россия"
 
-#: .\cv\templates\cv\assignments.html:1440 .\cv\templates\cv\index.html:421
+#: .\cv\templates\cv\assignments.html:1033 .\cv\templates\cv\index.html:327
 msgid "General Director"
 msgstr "Учредитель, Генеральный директор"
 
-#: .\cv\templates\cv\assignments.html:1446
+#: .\cv\templates\cv\assignments.html:1038
 msgid "Managing team of 17 specialists"
 msgstr "Управление командой из 17 специалистов."
 
-#: .\cv\templates\cv\assignments.html:1455
+#: .\cv\templates\cv\assignments.html:1042
 msgid "Optimisation of capacity of storage facilities"
 msgstr "Оптимизация использования складских площадей."
 
-#: .\cv\templates\cv\assignments.html:1479
+#: .\cv\templates\cv\assignments.html:1050
 msgid "Development of analytical reports for the company owner;"
 msgstr "Составление аналитических отчётов для собственника компании"
 
-#: .\cv\templates\cv\assignments.html:1482
+#: .\cv\templates\cv\assignments.html:1051
 msgid ""
 "Organisation and implementation of consulting/advisory missions of senior "
 "business experts from the Netherlands and Canada for the owned company."
@@ -1107,7 +1168,7 @@ msgstr ""
 "Организация и реализация для собственной компании консультационных миссий "
 "экспертов из Голландии и Канады"
 
-#: .\cv\templates\cv\assignments.html:1542
+#: .\cv\templates\cv\assignments.html:1103
 msgid ""
 "The Tacis Local Support Office, SCR-E/110990/C/SV/RU \"Support to Local "
 "Capacity Building through Local Support Offices in the RF\""
@@ -1116,19 +1177,19 @@ msgstr ""
 "в развитии местных возможностей посредством Региональных Бюро Поддержки "
 "(Технические Офисы) в Российской Федерации»"
 
-#: .\cv\templates\cv\assignments.html:1573 .\cv\templates\cv\index.html:442
+#: .\cv\templates\cv\assignments.html:1121 .\cv\templates\cv\index.html:347
 msgid "Project Cycle Management Expert / Team Leader’s Counterpartner"
 msgstr ""
 "Эксперт по управлению проектным циклом / Контрпартнёр руководителя "
 "представительства"
 
-#: .\cv\templates\cv\assignments.html:1579
-#: .\cv\templates\cv\assignments.html:1724
+#: .\cv\templates\cv\assignments.html:1126
+#: .\cv\templates\cv\assignments.html:1219
 msgid "Assisting in management of team of 4 experts"
 msgstr "Помощь в управлении командой из 4 специалистов."
 
-#: .\cv\templates\cv\assignments.html:1582
-#: .\cv\templates\cv\assignments.html:1727
+#: .\cv\templates\cv\assignments.html:1128
+#: .\cv\templates\cv\assignments.html:1221
 msgid ""
 "Facilitating the Tacis Coordinating Unit, the EC Delegation and the Tacis "
 "projects in the region"
@@ -1136,8 +1197,8 @@ msgstr ""
 "Оказание содействия НКБ Тасис, Представительству ЕК и проектам Тасис в "
 "регионах"
 
-#: .\cv\templates\cv\assignments.html:1585
-#: .\cv\templates\cv\assignments.html:1733
+#: .\cv\templates\cv\assignments.html:1129
+#: .\cv\templates\cv\assignments.html:1223
 msgid ""
 "Monitoring and Evaluation of Technical assistance projects at the request of "
 "the Tacis CU and the EC Delegation"
@@ -1145,7 +1206,7 @@ msgstr ""
 "Мониторинг и оценка проектов технической помощи по запросу НКБ Тасис и "
 "Представительства ЕС"
 
-#: .\cv\templates\cv\assignments.html:1588
+#: .\cv\templates\cv\assignments.html:1130
 msgid ""
 "Ex-post evaluation of completed projects in order to measure real impact and "
 "sustainability, at the request of the NCU and/or the CEC Delegation in Moscow"
@@ -1154,7 +1215,7 @@ msgstr ""
 "воздействия и устойчивости, по запросу НКБ и/или Представительства ЕС в "
 "Москве."
 
-#: .\cv\templates\cv\assignments.html:1591
+#: .\cv\templates\cv\assignments.html:1131
 msgid ""
 "Preparation of quarterly review of Lessons Learnt in Project Implementation "
 "in the regions of the LSO responsibility"
@@ -1162,7 +1223,7 @@ msgstr ""
 "Подготовка ежеквартального обзора уроков, извлеченных в ходе реализации "
 "проектов в регионах ответственности РБП"
 
-#: .\cv\templates\cv\assignments.html:1597
+#: .\cv\templates\cv\assignments.html:1133
 msgid ""
 "Budget administration of the Regional Local Support Office including review "
 "of agreements and cost plans, ensuring compliance with financial regulations "
@@ -1172,15 +1233,15 @@ msgstr ""
 "соглашений и планов затрат, обеспечение соблюдения финансовых положений и "
 "правил, а также установленных правил и процедур;"
 
-#: .\cv\templates\cv\assignments.html:1600
-#: .\cv\templates\cv\assignments.html:1748
+#: .\cv\templates\cv\assignments.html:1134
+#: .\cv\templates\cv\assignments.html:1228
 msgid ""
 "Monthly financial monitoring and preparation of budget performance reports"
 msgstr ""
 "Ежемесячный финансовый мониторинг и подготовка отчётов об исполнении бюджета."
 
-#: .\cv\templates\cv\assignments.html:1603
-#: .\cv\templates\cv\assignments.html:1751
+#: .\cv\templates\cv\assignments.html:1135
+#: .\cv\templates\cv\assignments.html:1229
 msgid ""
 "Preparation of Monthly Reviews on local political, economic and social "
 "developments in the region"
@@ -1188,26 +1249,26 @@ msgstr ""
 "Подготовка ежемесячных обзоров местных политических, экономических и "
 "социальных событий в регионе."
 
-#: .\cv\templates\cv\assignments.html:1606
-#: .\cv\templates\cv\assignments.html:1754
+#: .\cv\templates\cv\assignments.html:1136
+#: .\cv\templates\cv\assignments.html:1230
 msgid "Facilitating Local Administrations and local applicants"
 msgstr "Содействие местным администрациям и местным заявителям"
 
-#: .\cv\templates\cv\assignments.html:1609
-#: .\cv\templates\cv\assignments.html:1757
+#: .\cv\templates\cv\assignments.html:1137
+#: .\cv\templates\cv\assignments.html:1231
 msgid ""
 "Participation in various events (seminars, conferences, Round Tables, etc)"
 msgstr ""
 "Участие в различных мероприятиях (семинарах, конференциях, круглых столах и "
 "др.)"
 
-#: .\cv\templates\cv\assignments.html:1612
-#: .\cv\templates\cv\assignments.html:1760
+#: .\cv\templates\cv\assignments.html:1138
+#: .\cv\templates\cv\assignments.html:1232
 msgid "Capacity Building through Tacis Information Days"
 msgstr "Наращивание потенциала посредством Информационных Дней Тасис"
 
-#: .\cv\templates\cv\assignments.html:1615
-#: .\cv\templates\cv\assignments.html:1763
+#: .\cv\templates\cv\assignments.html:1139
+#: .\cv\templates\cv\assignments.html:1233
 msgid ""
 "Training courses on Project Cycle Management and in-house PCM workshops "
 "(developing curricula, training materials; drafting training methodologies "
@@ -1219,7 +1280,7 @@ msgstr ""
 "методологий обучения и оценка потребностей; организация и проведение "
 "тренингов: 1- и 2-дневных семинаров)."
 
-#: .\cv\templates\cv\assignments.html:1675
+#: .\cv\templates\cv\assignments.html:1191
 msgid ""
 "The Urals Tacis Technical Office, C7RUS9502 \"Five Tacis Technical Offices "
 "in the RF\""
@@ -1227,24 +1288,24 @@ msgstr ""
 "Уральский Технический Офис Тасис, C7RUS9502 «Пять технических офисов Тасис в "
 "РФ»"
 
-#: .\cv\templates\cv\assignments.html:1703
+#: .\cv\templates\cv\assignments.html:1207
 msgid "Mr. Lars Adermalm, Project Manager"
 msgstr "Ларс Адермальм, руководитель проекта"
 
-#: .\cv\templates\cv\assignments.html:1718
+#: .\cv\templates\cv\assignments.html:1214
 msgid "Project Cycle Management Expert / Team Leader's Counterpartner"
 msgstr ""
 "Эксперт по управлению проектным циклом / Контрпартнёр руководителя "
 "представительства"
 
-#: .\cv\templates\cv\assignments.html:1730
+#: .\cv\templates\cv\assignments.html:1222
 msgid ""
 "Organisation and participation in the evaluation missions of the EU Court of "
 "Auditors in 1997."
 msgstr ""
 "Организация и участие в оценочных миссиях Счетной палаты ЕС в 1997 году."
 
-#: .\cv\templates\cv\assignments.html:1736
+#: .\cv\templates\cv\assignments.html:1224
 msgid ""
 "Ex-post evaluation of completed projects in order to measure real impact and "
 "sustainability, at the request of the Tacis CU and/or the CEC Delegation in "
@@ -1254,7 +1315,7 @@ msgstr ""
 "воздействия и устойчивости, по запросу НКБ Тасис и/или Представительства ЕС "
 "в Москве."
 
-#: .\cv\templates\cv\assignments.html:1739
+#: .\cv\templates\cv\assignments.html:1225
 msgid ""
 "Preparation of quarterly review of Lessons Learnt in Project Implementation "
 "in the regions of the TO responsibility"
@@ -1262,7 +1323,7 @@ msgstr ""
 "Подготовка ежеквартального обзора уроков, извлеченных в ходе реализации "
 "проектов в регионах ответственности РБП."
 
-#: .\cv\templates\cv\assignments.html:1742
+#: .\cv\templates\cv\assignments.html:1226
 msgid ""
 "Maintenance of the regional database with the monitoring and evaluation "
 "reports of the projects implemented in the regions of the TO responsibility"
@@ -1270,7 +1331,7 @@ msgstr ""
 "Ведение региональной базы данных с отчётами по мониторингу и оценке "
 "проектов, реализуемых в регионах ответственности РБП."
 
-#: .\cv\templates\cv\assignments.html:1745
+#: .\cv\templates\cv\assignments.html:1227
 msgid ""
 "Budget administration of the Urals Tacis Technical Office including review "
 "of agreements and cost plans, ensuring compliance with financial regulations "
@@ -1280,41 +1341,41 @@ msgstr ""
 "соглашений и планов затрат, обеспечение соблюдения финансовых положений и "
 "правил, а также установленных процедур;"
 
-#: .\cv\templates\cv\assignments.html:1827
-#: .\cv\templates\cv\assignments.html:1928
-#: .\cv\templates\cv\assignments.html:2028
+#: .\cv\templates\cv\assignments.html:1285
+#: .\cv\templates\cv\assignments.html:1358
+#: .\cv\templates\cv\assignments.html:1432
 msgid "Joint Venture \"Management and Production Systems\" MPS Ltd."
 msgstr "ООО «Системы Управления и Производства» «СМП»."
 
-#: .\cv\templates\cv\assignments.html:1833
-#: .\cv\templates\cv\assignments.html:1934
-#: .\cv\templates\cv\assignments.html:2034
-#: .\cv\templates\cv\assignments.html:2152
-#: .\cv\templates\cv\assignments.html:2270
+#: .\cv\templates\cv\assignments.html:1289
+#: .\cv\templates\cv\assignments.html:1362
+#: .\cv\templates\cv\assignments.html:1436
+#: .\cv\templates\cv\assignments.html:1518
+#: .\cv\templates\cv\assignments.html:1600
 msgid "Mrs. Ljudmila Orlova, General Director"
 msgstr "Людмила Орлова, Генеральный директор"
 
-#: .\cv\templates\cv\assignments.html:1836
-#: .\cv\templates\cv\assignments.html:1937
-#: .\cv\templates\cv\assignments.html:2037
-#: .\cv\templates\cv\assignments.html:2155
-#: .\cv\templates\cv\assignments.html:2273
+#: .\cv\templates\cv\assignments.html:1290
+#: .\cv\templates\cv\assignments.html:1363
+#: .\cv\templates\cv\assignments.html:1437
+#: .\cv\templates\cv\assignments.html:1519
+#: .\cv\templates\cv\assignments.html:1601
 msgid "str. Kuibysheva 88, Samara, 443099, Russia"
 msgstr "ул. Куйбышева 88, Самара, 443099, Россия"
 
-#: .\cv\templates\cv\assignments.html:1844
+#: .\cv\templates\cv\assignments.html:1296
 msgid "Director of MPS Consulting / Investment Project Preparation Department"
 msgstr "Директор Управления Инвестиционного Проектирования (УИП)"
 
-#: .\cv\templates\cv\assignments.html:1850
+#: .\cv\templates\cv\assignments.html:1301
 msgid "Managing team of 12 experts"
 msgstr "Управление командой из 12 специалистов."
 
-#: .\cv\templates\cv\assignments.html:1853
+#: .\cv\templates\cv\assignments.html:1303
 msgid "Managing the Department"
 msgstr "Управление департаментом УИП"
 
-#: .\cv\templates\cv\assignments.html:1855
+#: .\cv\templates\cv\assignments.html:1304
 msgid ""
 "(organisation and planning of the department activities, co-ordination of "
 "activities of the departments, co-ordination of relations with other "
@@ -1325,12 +1386,12 @@ msgstr ""
 "координация отношений с другими управлениями компании, систематический "
 "контроль, измерение и оценка работы и результатов УИП);"
 
-#: .\cv\templates\cv\assignments.html:1859
+#: .\cv\templates\cv\assignments.html:1306
 msgid "Participation in development of business-plans andfeasibility studies"
 msgstr "Участие в разработке бизнес-планов и технико-экономических обоснований"
 
-#: .\cv\templates\cv\assignments.html:1860
-#: .\cv\templates\cv\assignments.html:1964
+#: .\cv\templates\cv\assignments.html:1306
+#: .\cv\templates\cv\assignments.html:1379
 msgid ""
 "(analysis of viability of the developing projects, development of investment "
 "proposals, analysis of bottlenecks of the projects, presentation of the "
@@ -1340,17 +1401,17 @@ msgstr ""
 "предложений, анализ, корректировка и разработка инвестиционных проектов в "
 "процессе работы с финансово-инвестиционными структурами)."
 
-#: .\cv\templates\cv\assignments.html:1864
-#: .\cv\templates\cv\assignments.html:1968
+#: .\cv\templates\cv\assignments.html:1307
+#: .\cv\templates\cv\assignments.html:1381
 msgid "Designing and implementation of Monitoring and Evaluation"
 msgstr "Разработка и реализация мониторинга и оценки"
 
-#: .\cv\templates\cv\assignments.html:1865
-#: .\cv\templates\cv\assignments.html:1969
+#: .\cv\templates\cv\assignments.html:1307
+#: .\cv\templates\cv\assignments.html:1381
 msgid "of Technical assistance and investment projects."
 msgstr "технической помощи и инвестиционных проектов."
 
-#: .\cv\templates\cv\assignments.html:1945
+#: .\cv\templates\cv\assignments.html:1369
 msgid ""
 "Management and Economic assistant of Managing Director / Co-ordinator of "
 "Experts' Pool (division) in MPS"
@@ -1358,20 +1419,20 @@ msgstr ""
 "Помощник Управляющего директора по вопросам руководства и экономики / "
 "Координатор Группы Экспертов"
 
-#: .\cv\templates\cv\assignments.html:1952
-#: .\cv\templates\cv\assignments.html:2052
+#: .\cv\templates\cv\assignments.html:1374
+#: .\cv\templates\cv\assignments.html:1448
 msgid "Assisting in management of the company of 125 people"
 msgstr "Помощь в управлении компанией из 125 человек."
 
-#: .\cv\templates\cv\assignments.html:1954
+#: .\cv\templates\cv\assignments.html:1375
 msgid "Coordinating the work of 12 experts"
 msgstr "Координация работы 12 экспертов"
 
-#: .\cv\templates\cv\assignments.html:1957
+#: .\cv\templates\cv\assignments.html:1376
 msgid "Managing the Experts' Pool"
 msgstr "Управление пулом экспертов"
 
-#: .\cv\templates\cv\assignments.html:1958
+#: .\cv\templates\cv\assignments.html:1376
 msgid ""
 "(organisation and planning of the division activities, co-ordination of "
 "individual experts' activities in the company, co-ordination of relations "
@@ -1383,16 +1444,16 @@ msgstr ""
 "взаимоотношений с другими подразделениями компании, осуществления "
 "мониторинга деятельности экспертов по различным контрактам);"
 
-#: .\cv\templates\cv\assignments.html:1962
+#: .\cv\templates\cv\assignments.html:1378
 msgid "Participation in development of business-plans and feasibility studies"
 msgstr ""
 "Участие в разработке бизнес-планов и технико-экономических обоснований "
 
-#: .\cv\templates\cv\assignments.html:2045
+#: .\cv\templates\cv\assignments.html:1443
 msgid "Management and Economic assistant of MPS Managing Director"
 msgstr "Помощник Управляющего директора по вопросам руководства и экономики"
 
-#: .\cv\templates\cv\assignments.html:2055
+#: .\cv\templates\cv\assignments.html:1449
 msgid ""
 "Assistance to Managing Director and Deputy Managing Director carrying out "
 "special tasks and assignments."
@@ -1400,11 +1461,11 @@ msgstr ""
 "Помощь управляющему директору и заместителю управляющего директора в "
 "проведении специальных мероприятий и контрактов."
 
-#: .\cv\templates\cv\assignments.html:2059
+#: .\cv\templates\cv\assignments.html:1450
 msgid "Improving management performance in the company"
 msgstr "Совершенствование системы управления в компании"
 
-#: .\cv\templates\cv\assignments.html:2060
+#: .\cv\templates\cv\assignments.html:1450
 msgid ""
 "(introduction of performance standards for staff, setting up appropriate "
 "information system, staff appraisal procedures, defining strategy tasks for "
@@ -1414,11 +1475,11 @@ msgstr ""
 "информационной системы, процедуры оценки персонала, определение "
 "стратегических задач компании, мониторинг)."
 
-#: .\cv\templates\cv\assignments.html:2063
+#: .\cv\templates\cv\assignments.html:1451
 msgid "Administrative work"
 msgstr "Административная работа"
 
-#: .\cv\templates\cv\assignments.html:2064
+#: .\cv\templates\cv\assignments.html:1451
 msgid ""
 "(preparing reports, management information, business plans, contracts, "
 "proposals, business letters and other documents)."
@@ -1426,16 +1487,16 @@ msgstr ""
 "(подготовка отчетов, управленческой информации, бизнес-планов, договоров, "
 "предложений, деловых писем и других документов)."
 
-#: .\cv\templates\cv\assignments.html:2123
-#: .\cv\templates\cv\assignments.html:2242
+#: .\cv\templates\cv\assignments.html:1502
+#: .\cv\templates\cv\assignments.html:1584
 msgid "Tacis \"EC Food Distribution Study\" project"
 msgstr "Проект ЕС «Сельхозпродукция: от фермы до потребителя»"
 
-#: .\cv\templates\cv\assignments.html:2163 .\cv\templates\cv\index.html:476
+#: .\cv\templates\cv\assignments.html:1525 .\cv\templates\cv\index.html:375
 msgid "Counterpart to the EU Management Training Expert"
 msgstr "Контрпартнер эксперта ЕС по обучению"
 
-#: .\cv\templates\cv\assignments.html:2170
+#: .\cv\templates\cv\assignments.html:1530
 msgid ""
 "Assistance in the development of a target group oriented didactic concept "
 "based on Action Learning;"
@@ -1443,7 +1504,7 @@ msgstr ""
 "Помощь в создании целевой группы, ориентированной на обучение дидактической "
 "концепции «Обучение через действие»;"
 
-#: .\cv\templates\cv\assignments.html:2174
+#: .\cv\templates\cv\assignments.html:1531
 msgid ""
 "Assistance in preparation and implementation of management training seminars "
 "and in development of training manuals"
@@ -1451,7 +1512,7 @@ msgstr ""
 "Помощь в разработке и проведении обучающих семинаров по менеджменту и в "
 "подготовки учебных пособий "
 
-#: .\cv\templates\cv\assignments.html:2175
+#: .\cv\templates\cv\assignments.html:1531
 msgid ""
 "(Introduction to Planning, Introduction to Time Management, Introduction to "
 "Action Centred Leadership, Introduction to Marketing, Introduction to "
@@ -1461,7 +1522,7 @@ msgstr ""
 "лидерство через действие, введение в маркетинг, введение в управление "
 "предприятием, общая дидактическая концепция);"
 
-#: .\cv\templates\cv\assignments.html:2178
+#: .\cv\templates\cv\assignments.html:1532
 msgid ""
 "Development of business games based on the principles of Action Learning for "
 "the above mentioned subjects;"
@@ -1469,33 +1530,33 @@ msgstr ""
 "Разработка деловых игр, основанных на принципах “Обучение через действие” "
 "для вышеуказанных тем;"
 
-#: .\cv\templates\cv\assignments.html:2182
+#: .\cv\templates\cv\assignments.html:1533
 msgid "Assistance in the organisation of Study Tours to West Europe"
 msgstr "Помощь в организации обучающих поездок в Западную Европу"
 
-#: .\cv\templates\cv\assignments.html:2183
+#: .\cv\templates\cv\assignments.html:1533
 msgid "for the Meat, Dairy, Farm and Wholesale & Retail Sectors."
 msgstr ""
 "для специалистов мясной и молочной промышленности, фермеров и специалистов "
 "оптовой/розничной торговли."
 
-#: .\cv\templates\cv\assignments.html:2281
+#: .\cv\templates\cv\assignments.html:1607
 msgid "Assistant of the EU Management Training Expert"
 msgstr "Ассистент эксперта ЕС по обучению менеджменту"
 
-#: .\cv\templates\cv\assignments.html:2287
+#: .\cv\templates\cv\assignments.html:1612
 msgid "Probation period (2 months)"
 msgstr "Испытательный срок (2 месяца)"
 
-#: .\cv\templates\cv\assignments.html:2288
+#: .\cv\templates\cv\assignments.html:1614
 msgid "OUTPUTS:"
 msgstr "ДОСТИЖЕНИЯ:"
 
-#: .\cv\templates\cv\assignments.html:2291
+#: .\cv\templates\cv\assignments.html:1617
 msgid "I learnt the West European principles of Action Learning Approach"
 msgstr "Я изучил западноевропейские принципы подхода к обучению действием."
 
-#: .\cv\templates\cv\assignments.html:2294
+#: .\cv\templates\cv\assignments.html:1618
 msgid ""
 "I assisted my EU colleagues in preparation of their presentation materials "
 "in Russian"
@@ -1503,13 +1564,13 @@ msgstr ""
 "Я помогал своим коллегам из ЕС в подготовке их презентационных материалов на "
 "русском языке."
 
-#: .\cv\templates\cv\assignments.html:2307
+#: .\cv\templates\cv\assignments.html:1629
 msgid ""
 "... meanwhile in between ... Various international short-term assignments"
 msgstr "... тем временем ... Различные международные краткосрочные контракты."
 
-#: .\cv\templates\cv\assignments.html:2437
-#: .\cv\templates\cv\assignments_st.html:910 .\cv\templates\cv\index.html:514
+#: .\cv\templates\cv\assignments.html:1722
+#: .\cv\templates\cv\assignments_st.html:910 .\cv\templates\cv\index.html:407
 msgid "Go to Top"
 msgstr "Наверх"
 
@@ -1703,31 +1764,39 @@ msgid "Business seminars I carried out for SMEs"
 msgstr ""
 "Бизнес-семинары, которые я проводил для предприятий малого и среднего бизнеса"
 
-#: .\cv\templates\cv\base.html:50
+#: .\cv\templates\cv\base.html:29
 msgid "Home"
 msgstr "Домой"
 
-#: .\cv\templates\cv\base.html:54 .\cv\templates\cv\index.html:95
+#: .\cv\templates\cv\base.html:32 .\cv\templates\cv\index.html:74
 msgid "Education"
 msgstr "Образование"
 
-#: .\cv\templates\cv\base.html:63 .\cv\templates\cv\education-2.html:40
+#: .\cv\templates\cv\base.html:36 .\cv\templates\cv\education-1.html:15
+msgid "Saint-Petersburg State Marine Technical University"
+msgstr "Санкт-Петербургский государственный морской технический университет"
+
+#: .\cv\templates\cv\base.html:37 .\cv\templates\cv\education-2.html:40
 msgid "The Urals-Siberia Institute of Business"
 msgstr "Урало-Сибирский институт бизнеса"
 
-#: .\cv\templates\cv\base.html:69
+#: .\cv\templates\cv\base.html:38 .\cv\views.py:28
+msgid "Training Courses"
+msgstr "Учебные курсы"
+
+#: .\cv\templates\cv\base.html:39
 msgid "IT Course"
 msgstr "ИТ-курс"
 
-#: .\cv\templates\cv\base.html:73
+#: .\cv\templates\cv\base.html:42
 msgid "Long-Term Assignments"
 msgstr "Долгосрочные контракты"
 
-#: .\cv\templates\cv\base.html:76
+#: .\cv\templates\cv\base.html:43
 msgid "Short-Term Assignments"
 msgstr "Краткосрочные контракты"
 
-#: .\cv\templates\cv\base.html:127
+#: .\cv\templates\cv\base.html:82
 msgid "set the language"
 msgstr "установить язык"
 
@@ -1745,10 +1814,6 @@ msgstr ""
 "путём создания кораблестроительного факультета Ленинградского "
 "политехнического института. После основания в новом институте обучалось "
 "около 200 студентов."
-
-#: .\cv\templates\cv\education-1.html:15
-msgid "Saint-Petersburg State Marine Technical University"
-msgstr "Санкт-Петербургский государственный морской технический университет"
 
 #: .\cv\templates\cv\education-1.html:18
 msgid ""
@@ -1821,7 +1886,7 @@ msgstr ""
 "Наведите указатель мыши на изображение ниже, чтобы открыть раскрывающееся "
 "содержание."
 
-#: .\cv\templates\cv\education-2.html:33 .\cv\templates\cv\index.html:102
+#: .\cv\templates\cv\education-2.html:33 .\cv\templates\cv\index.html:78
 msgid "Diploma of Master of Business Administration"
 msgstr "Диплом Мастера Делового Администрирования (МВА)"
 
@@ -1905,125 +1970,125 @@ msgstr "родной"
 msgid "Curriculum Vitae"
 msgstr "Резюме"
 
-#: .\cv\templates\cv\index.html:32 .\cv\templates\cv\index.html:315
+#: .\cv\templates\cv\index.html:29 .\cv\templates\cv\index.html:227
 msgid "Eugene"
 msgstr "Евгений"
 
-#: .\cv\templates\cv\index.html:34 .\cv\templates\cv\index.html:317
+#: .\cv\templates\cv\index.html:31 .\cv\templates\cv\index.html:229
 msgid "Gaidyshev"
 msgstr "Гайдышев"
 
-#: .\cv\templates\cv\index.html:38
+#: .\cv\templates\cv\index.html:35
 msgid "General"
 msgstr "Общее"
 
-#: .\cv\templates\cv\index.html:40
+#: .\cv\templates\cv\index.html:37
 msgid "Date of Birth:"
 msgstr "Дата рождения:"
 
-#: .\cv\templates\cv\index.html:42
+#: .\cv\templates\cv\index.html:38
 msgid "the 1 <sup>st</sup> of December, 1970"
 msgstr "01 декабря 1970 г."
 
-#: .\cv\templates\cv\index.html:44
+#: .\cv\templates\cv\index.html:39
 msgid "Place of Birth:"
 msgstr "Место рождения:"
 
-#: .\cv\templates\cv\index.html:51
+#: .\cv\templates\cv\index.html:42
 msgid "Kuibyshev, the USSR"
 msgstr "Куйбышев, СССР"
 
-#: .\cv\templates\cv\index.html:54
+#: .\cv\templates\cv\index.html:44
 msgid "Nationality(ies) at birth:"
 msgstr "Гражданство по рождению:"
 
-#: .\cv\templates\cv\index.html:62
+#: .\cv\templates\cv\index.html:47
 msgid "the USSR"
 msgstr "СССР"
 
-#: .\cv\templates\cv\index.html:65
+#: .\cv\templates\cv\index.html:49
 msgid "Present nationality(ies):"
 msgstr "Настоящее гражданство:"
 
-#: .\cv\templates\cv\index.html:75
+#: .\cv\templates\cv\index.html:54
 msgid "Sex:"
 msgstr "Пол:"
 
-#: .\cv\templates\cv\index.html:76
+#: .\cv\templates\cv\index.html:55
 msgid "Male"
 msgstr "Мужской"
 
-#: .\cv\templates\cv\index.html:77
+#: .\cv\templates\cv\index.html:56
 msgid "Marital status:"
 msgstr "Семейное положение:"
 
-#: .\cv\templates\cv\index.html:78
+#: .\cv\templates\cv\index.html:57
 msgid "Married"
 msgstr "Женат"
 
-#: .\cv\templates\cv\index.html:79
+#: .\cv\templates\cv\index.html:58
 msgid "Permanent address:"
 msgstr "Постоянный адрес:"
 
-#: .\cv\templates\cv\index.html:80
+#: .\cv\templates\cv\index.html:59
 msgid "ul. Radischeva 10-27"
 msgstr "ул. Радищева д.10 кв.27"
 
-#: .\cv\templates\cv\index.html:81
+#: .\cv\templates\cv\index.html:60
 msgid "Ekaterinburg, 620014"
 msgstr "Екатеринбург, 620014"
 
-#: .\cv\templates\cv\index.html:86
+#: .\cv\templates\cv\index.html:65
 msgid "Contacts"
 msgstr "Контактные данные"
 
-#: .\cv\templates\cv\index.html:88
+#: .\cv\templates\cv\index.html:67
 msgid "Phone:"
 msgstr "Телефон:"
 
-#: .\cv\templates\cv\index.html:90
+#: .\cv\templates\cv\index.html:69
 msgid "E-mail:"
 msgstr "Эл. почта:"
 
-#: .\cv\templates\cv\index.html:99
+#: .\cv\templates\cv\index.html:77
 msgid ""
 "Diploma “Suma Cum Laude”, <br />Master of Economy and Management of "
 "Enterprises"
 msgstr "Диплом с отличием <br />по экономике и управлению предприятием"
 
-#: .\cv\templates\cv\index.html:108
+#: .\cv\templates\cv\index.html:80
 msgid "Full Stack Web Development Course"
 msgstr "Полный курс веб-разработки"
 
-#: .\cv\templates\cv\index.html:114
+#: .\cv\templates\cv\index.html:85
 msgid "Languages"
 msgstr "Языки"
 
-#: .\cv\templates\cv\index.html:117
+#: .\cv\templates\cv\index.html:88
 msgid "READ"
 msgstr "ЧТЕНИЕ"
 
-#: .\cv\templates\cv\index.html:118
+#: .\cv\templates\cv\index.html:89
 msgid "WRITE"
 msgstr "ПИСЬМО"
 
-#: .\cv\templates\cv\index.html:119
+#: .\cv\templates\cv\index.html:90
 msgid "SPEAK"
 msgstr "РАЗГОВОР"
 
-#: .\cv\templates\cv\index.html:120
+#: .\cv\templates\cv\index.html:91
 msgid "UNDERSTAND"
 msgstr "ПОНИМАНИЕ"
 
-#: .\cv\templates\cv\index.html:182
+#: .\cv\templates\cv\index.html:152
 msgid "Skills in Web Development"
 msgstr "Опыт в веб-разработке"
 
-#: .\cv\templates\cv\index.html:321
+#: .\cv\templates\cv\index.html:233
 msgid "Profile"
 msgstr "Профиль"
 
-#: .\cv\templates\cv\index.html:325
+#: .\cv\templates\cv\index.html:236
 msgid ""
 "Direct experience in Project Cycle Management, Project Proposal Assessment, "
 "Project Monitoring and Evaluation."
@@ -2031,7 +2096,7 @@ msgstr ""
 "Непосредственный опыт управления проектным циклом, оценки проектных "
 "предложений, мониторинга и оценки проектов."
 
-#: .\cv\templates\cv\index.html:328
+#: .\cv\templates\cv\index.html:237
 msgid ""
 "Institutional capacity building of Local Governments in the field of project "
 "identification, formulation and implementation."
@@ -2039,7 +2104,7 @@ msgstr ""
 "Наращивание институционального потенциала местных органов власти в области "
 "определения, формулирования и реализации проектов."
 
-#: .\cv\templates\cv\index.html:331
+#: .\cv\templates\cv\index.html:238
 msgid ""
 "Experience in Business Support and Market Scanning for foreign companies "
 "willing to enter the emergency market."
@@ -2047,7 +2112,7 @@ msgstr ""
 "Опыт поддержки бизнеса и анализ рынка для иностранных компаний, желающих "
 "выйти на российский рынок."
 
-#: .\cv\templates\cv\index.html:334
+#: .\cv\templates\cv\index.html:239
 msgid ""
 "29 years experience as an Expert/Consultant/Manager in various international "
 "projects, and commercial enterprises."
@@ -2055,7 +2120,7 @@ msgstr ""
 "29-летний опыт работы экспертом/консультантом/менеджером в различных "
 "международных проектах и ​​коммерческих предприятиях."
 
-#: .\cv\templates\cv\index.html:337
+#: .\cv\templates\cv\index.html:240
 msgid ""
 "Human resource development of local beneficiaries of the EU funded projects "
 "for ensuring sustainability and continuation of after-project activities."
@@ -2063,14 +2128,14 @@ msgstr ""
 "Развитие человеческих ресурсов местных бенефициаров проектов, финансируемых "
 "ЕС, для обеспечения устойчивости и продолжения послепроектной деятельности."
 
-#: .\cv\templates\cv\index.html:340
+#: .\cv\templates\cv\index.html:241
 msgid ""
 "Advanced development of training manuals and execution of training seminars "
 "and workshops."
 msgstr ""
 "Разработка учебных пособий и проведение обучающих семинаров и мастер-классов."
 
-#: .\cv\templates\cv\index.html:343
+#: .\cv\templates\cv\index.html:242
 msgid ""
 "Relevant experience in various Management fields: Development Strategies; "
 "Budgeting; Team building; Action Plans; Planning and Monitoring."
@@ -2078,7 +2143,7 @@ msgstr ""
 "Опыт работы в различных областях менеджмента: Стратегии развития; "
 "Бюджетирование; Тимбилдинг; Планы действий; Планирование и мониторинг."
 
-#: .\cv\templates\cv\index.html:346
+#: .\cv\templates\cv\index.html:243
 msgid ""
 "Distant learning and obtaining a new profession and knowledge as Fullstack "
 "Developer based on Phyton."
@@ -2086,27 +2151,27 @@ msgstr ""
 "Дистанционное обучение и получение новой профессии в качестве 'Full Stack' "
 "разработчика на Python."
 
-#: .\cv\templates\cv\index.html:351
+#: .\cv\templates\cv\index.html:247
 msgid "Experience"
 msgstr "Практический опыт"
 
-#: .\cv\templates\cv\index.html:361
+#: .\cv\templates\cv\index.html:259 .\cv\templates\cv\index.html:269
+msgid "(click for more information about Positions and Duties)"
+msgstr "(нажмите, чтобы узнать больше о должности и обязанностях)"
+
+#: .\cv\templates\cv\index.html:267
 msgid "Freelancer"
 msgstr "Фрилансер"
 
-#: .\cv\templates\cv\index.html:363
-msgid "(click for more information about Positions and Duties)"
-msgstr ""
-
-#: .\cv\templates\cv\index.html:373
+#: .\cv\templates\cv\index.html:279
 msgid "Optima Group (Ekaterinburg, Russia)"
 msgstr "ООО 'Оптима Групп' (Екатеринбург, Россия)"
 
-#: .\cv\templates\cv\index.html:393
+#: .\cv\templates\cv\index.html:299
 msgid "(Hong Kong) in Ekaterinburg, Russia"
 msgstr "(Гонконг) в Екатеринбурге, Россия"
 
-#: .\cv\templates\cv\index.html:403
+#: .\cv\templates\cv\index.html:309
 msgid ""
 "Netherlands Business Support Office (NBSO finded by the Government of the "
 "Netherlands) in Ekaterinburg, Russia"
@@ -2114,7 +2179,7 @@ msgstr ""
 "Офис Поддержки Бизнеса Нидерландов (NBSO, созданный правительством "
 "Нидерландов) в Екатеринбурге, Россия"
 
-#: .\cv\templates\cv\index.html:413
+#: .\cv\templates\cv\index.html:319
 msgid ""
 "Non-commercial organisation “International Foundation – Legacy” in "
 "Ekaterinburg, Russia"
@@ -2122,46 +2187,46 @@ msgstr ""
 "Некоммерческая организация «Международный Фонд – Наследие» в Екатеринбурге, "
 "Россия"
 
-#: .\cv\templates\cv\index.html:423
+#: .\cv\templates\cv\index.html:329
 msgid "JSC “SAMIX Ekaterinburg”, Russia"
 msgstr "ООО «САМИКС Екатеринбург», Россия"
 
-#: .\cv\templates\cv\index.html:433
+#: .\cv\templates\cv\index.html:339
 msgid ""
 "The Tacis Local Support Office (LSO finded by the EU) in Ekaterinburg, Russia"
 msgstr "Региональное Бюро Поддержки Тасис ЕС в Екатеринбурге, Россия"
 
-#: .\cv\templates\cv\index.html:445
+#: .\cv\templates\cv\index.html:349
 msgid ""
 "The Urals Tacis Technical Office, (Tacis TO finded by the EU) in "
 "Ekaterinburg, Russia"
 msgstr "Уральский Технический Офис Тасис ЕС в Екатеринбурге, Россия"
 
-#: .\cv\templates\cv\index.html:454
+#: .\cv\templates\cv\index.html:357
 msgid ""
 "Director of MPS Consulting and Investment Project Preparation Department"
 msgstr ""
 "Директор департамента консалтинга и подготовки инвестиционных проектов СМП"
 
-#: .\cv\templates\cv\index.html:457
+#: .\cv\templates\cv\index.html:359
 msgid "Management and Production Systems MPS Ltd. in Samara, Russia"
 msgstr "ООО «Системы менеджмента и производства (СМП)» в Самаре, Россия"
 
-#: .\cv\templates\cv\index.html:463
+#: .\cv\templates\cv\index.html:365
 msgid "(... meanwhile in between ...)"
 msgstr "(... тем временем между делом ...)"
 
-#: .\cv\templates\cv\index.html:466
+#: .\cv\templates\cv\index.html:367
 msgid "Various international short-term assignments"
 msgstr "Различные международные краткосрочные контракты"
 
-#: .\cv\templates\cv\index.html:479
+#: .\cv\templates\cv\index.html:377
 msgid "Tacis “EC Food Distribution Study” project in Samara, Russia"
 msgstr ""
 "Проект Тасис «Исследование ЕС по распределению продуктов питания в Самаре, "
 "Россия»"
 
-#: .\cv\templates\cv\index.html:494
+#: .\cv\templates\cv\index.html:388
 msgid "Portfolio of completed works"
 msgstr "Портфолио выполненных работ"
 
@@ -2177,37 +2242,73 @@ msgstr "Список законченных работ"
 msgid "Createx Homepage"
 msgstr "Домашняя страница Createx"
 
-#: .\cv\templates\cv\portfolio.html:25 .\cv\templates\cv\portfolio.html:70
+#: .\cv\templates\cv\portfolio.html:17 .\cv\templates\cv\portfolio.html:65
+msgid "practical layout exercise"
+msgstr "практическая отработка вёрсти"
+
+#: .\cv\templates\cv\portfolio.html:28 .\cv\templates\cv\portfolio.html:76
 msgid "Click to watch the Initial task of the website layout"
 msgstr "Нажмите, чтобы посмотреть Исходное задание по вёрстке сайта"
 
-#: .\cv\templates\cv\portfolio.html:60
+#: .\cv\templates\cv\portfolio.html:63
 msgid "Finsweet Homepage"
 msgstr "Домашняя страница Finsweet"
 
-#: .\cv\templates\cv\portfolio.html:104 .\cv\templates\cv\portfolio.html:158
+#: .\cv\templates\cv\portfolio.html:111
+msgid "Recipes Website"
+msgstr "Вебсайт рецептов"
+
+#: .\cv\templates\cv\portfolio.html:113
+msgid "course work — practical exercise"
+msgstr "курсовая работа — практика"
+
+#: .\cv\templates\cv\portfolio.html:154
 msgid "My diploma"
 msgstr "Моя дипломная работа"
 
-#: .\cv\templates\cv\portfolio.html:106 .\cv\templates\cv\portfolio.html:160
+#: .\cv\templates\cv\portfolio.html:156
 msgid "CRM project based on DJANGO 4"
 msgstr "CRM-проект на базе DJANGO 4"
 
-#: .\cv\templates\cv\portfolio.html:154 .\cv\templates\cv\portfolio.html:214
-msgid "Click to watch the screenshot of the page"
-msgstr "Нажмите, чтобы посмотреть скриншот страницы"
-
-#: .\cv\templates\cv\portfolio.html:166 .\cv\templates\cv\portfolio.html:218
+#: .\cv\templates\cv\portfolio.html:198 .\cv\templates\cv\portfolio.html:250
 msgid "Village website"
 msgstr "Вебсайт ТСН «Новокосулино-2»"
 
-#: .\cv\templates\cv\portfolio.html:167 .\cv\templates\cv\portfolio.html:220
+#: .\cv\templates\cv\portfolio.html:199 .\cv\templates\cv\portfolio.html:252
 msgid "project based on DJANGO 4"
 msgstr "проект на базе DJANGO 4"
 
-#: .\cv\templates\cv\portfolio.html:228
-msgid "Eshop Homepage"
-msgstr "Вебсайт «Типовой онлайн магазин»"
+#: .\cv\templates\cv\portfolio.html:246
+msgid "Click to watch the screenshot of the page"
+msgstr "Нажмите, чтобы посмотреть скриншот страницы"
+
+#: .\cv\templates\cv\portfolio.html:259
+msgid "draft Website for Perfume shop"
+msgstr "черновик онлайн магазина"
+
+#: .\cv\templates\cv\portfolio.html:261
+msgid "experimental work – practice"
+msgstr "экспериментальная работа — практика"
+
+#: .\cv\templates\cv\portfolio.html:302
+msgid "2d bank card — React component"
+msgstr "2d банковская карта — компонент React"
+
+#: .\cv\templates\cv\portfolio.html:304 .\cv\templates\cv\portfolio.html:347
+msgid "a component for use in React applications"
+msgstr "кастомный компонент для использования в React-приложениях"
+
+#: .\cv\templates\cv\portfolio.html:345
+msgid "3d bank card — React component"
+msgstr "3d банковская карта — компонент React"
+
+#: .\cv\templates\cv\portfolio.html:388
+msgid "Eshop Website"
+msgstr "Онлайн магазин"
+
+#: .\cv\templates\cv\portfolio.html:390
+msgid "pilot project for a prototype of an online store"
+msgstr "пилотный проект-образец онлайн магазина"
 
 #: .\cv\templates\cv\portfolio_createx.html:9
 #: .\cv\templates\cv\portfolio_finsweet.html:8
@@ -2226,10 +2327,6 @@ msgstr "Главная Страница"
 #: .\cv\views.py:14
 msgid "University"
 msgstr "Университет"
-
-#: .\cv\views.py:28
-msgid "Training Courses"
-msgstr "Учебные курсы"
 
 #: .\cv\views.py:35
 msgid "IT Skills"
@@ -2258,3 +2355,6 @@ msgstr "Домашняя страница Finsweet"
 #: .\cv\views.py:76
 msgid "My Diploma project"
 msgstr "Моя дипломная работа"
+
+#~ msgid "Eshop Homepage"
+#~ msgstr "Вебсайт «Типовой онлайн магазин»"
